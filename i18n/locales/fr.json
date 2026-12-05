@@ -31,7 +31,7 @@
   },
   "common": {
     "discover": "Découvrir",
-    "request": "Parler de votre projet"
+    "request": "Parler de ton projet"
   },
   "home": {
     "hero": {
@@ -158,7 +158,8 @@
       "title": "Le bois peut rester naturel. L’époxy peut devenir le design.",
       "p1": "L’époxy n’a pas besoin d’être présente dans chaque projet. Le bois peut également être travaillé seul afin de mettre en valeur son aspect naturel et créer des réalisations aussi pratiques que décoratives.",
       "p2": "Lorsqu’elle est utilisée, la résine peut être transparente, colorée, opaque ou translucide. Elle peut remplir certaines parties du bois, créer un contraste ou devenir l’élément principal du design.",
-      "p3": "Selon la réalisation, le bois et l’époxy peuvent aussi être combinés à du métal ou à des pièces imprimées en 3D lorsque le projet le demande."
+      "p3": "Selon la réalisation, le bois et l’époxy peuvent aussi être combinés à du métal ou à des pièces imprimées en 3D lorsque le projet le demande.",
+      "p4": "C'est cette liberté qui permet de créer des projets qui sortent des modèles standart."
     },
     "cta": {
       "eyebrow": "Projet sur mesure",

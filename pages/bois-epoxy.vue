@@ -59,48 +59,57 @@ useHead(() => ({
             show-filters
             :items="[
               {
-                src: '/images/bois-epoxy/galerie/IMG_2222.JPEG',
+                src: '/images/bois-epoxy/galerie/IMG_5025.png',
                 alt: t('wood.gallery.tableAlt'),
                 title: 'Table Rivière Noyer & Époxy Bleu Profond',
-                category: 'tables',
+                category: 'Tables & Mobilier',
                 categoryLabel: 'Mobilier Sur Mesure',
                 text: 'Noyer Massif & Résine Cristalline',
                 badge: 'Édition Prestige',
                 span: 'large'
               },
               {
-                src: '/images/bois-epoxy/galerie/mesa.PNG',
+                src: '/images/bois-epoxy/galerie/IMG_0866.JPEG',
                 alt: t('wood.gallery.tableAlt'),
                 title: t('wood.gallery.tableTitle'),
-                category: 'tables',
+                category: 'Tables & Mobilier',
                 categoryLabel: 'Tables',
                 text: t('wood.gallery.tableText'),
                 badge: 'Sur Mesure'
               },
               {
-                src: '/images/bois-epoxy/galerie/IMG_2224.JPEG',
+                src: '/images/bois-epoxy/galerie/IMG_2221.JPEG',
                 alt: t('wood.gallery.tableAlt'),
                 title: 'Table Basse & Résine Époxy Translucide',
-                category: 'tables',
+                category: 'Tables & Mobilier',
                 categoryLabel: 'Mobilier',
                 text: 'Veinures Organiques & Incrustations',
+                badge: 'Atelier Granby'
+              },
+              {
+                src: '/images/soudure-metal/galerie/IMG_3131.JPEG',
+                alt: t('wood.gallery.tableAlt'),
+                title: 'Bar',
+                category: 'Tables & Mobilier',
+                categoryLabel: 'Mobilier',
+                text: '',
                 badge: 'Atelier Granby'
               },
               {
                 src: '/images/bois-epoxy/galerie/IMG_3619.JPEG',
                 alt: t('wood.gallery.chessAlt'),
                 title: 'Jeu d’Échecs Prestige Bois & Résine Metallic',
-                category: 'chess',
+                category: 'Jeux & Échecs',
                 categoryLabel: 'Jeux d’Artisanat',
                 text: 'Plateau & Pièces Sculptées Sur Mesure',
                 badge: 'Création Signature',
                 span: 'large'
               },
               {
-                src: '/images/bois-epoxy/galerie/ajedrez.PNG',
+                src: '/images/bois-epoxy/galerie/IMG_2186.JPEG',
                 alt: t('wood.gallery.chessAlt'),
                 title: t('wood.gallery.chessTitle'),
-                category: 'chess',
+                category: 'Jeux & Échecs',
                 categoryLabel: 'Jeux',
                 text: t('wood.gallery.chessText'),
                 badge: 'Finition Main'
@@ -109,72 +118,120 @@ useHead(() => ({
                 src: '/images/bois-epoxy/galerie/ajedrez2.PNG',
                 alt: t('wood.gallery.chessDetailAlt'),
                 title: t('wood.gallery.chessDetailTitle'),
-                category: 'chess',
+                category: 'Jeux & Échecs',
                 categoryLabel: 'Détail',
                 text: t('wood.gallery.chessDetailText'),
                 badge: 'Savoir-Faire'
               },
-              /*{
-                src: '/images/bois-epoxy/galerie/cutting_board_studio.png',
+              {
+                src: '/images/bois-epoxy/galerie/IMG_4029.JPEG',
                 alt: t('wood.gallery.cuttingBoardAlt'),
-                title: 'Planche Gastronomique Bois de Bout & Époxy Bronze',
-                category: 'boards',
+                title: t('wood.gallery.cuttingBoardText'),
+                category: 'Planches & Art de la table',
                 categoryLabel: 'Art de la Table',
                 text: 'Bois Massif, Époxy & Huile Naturelle',
                 badge: 'Finition Fine',
                 span: 'large'
-              },*/
+              },
               {
-                src: '/images/bois-epoxy/galerie/IMG_3270.JPEG',
-                alt: t('wood.gallery.ouvres-bouteillesAlt'),
-                title: t('wood.gallery.ouvres-bouteillesTitle'),
-                category: 'boards',
+                src: '/images/bois-epoxy/galerie/IMG_3705.JPEG',
+                alt: t('wood.gallery.cuttingBoardAlt'),
+                title: t('wood.gallery.cuttingBoardText'),
+                /*title: t('wood.gallery.ouvres-bouteillesTitle'),*/
+                category: 'Planches & Art de la table',
                 categoryLabel: 'Ouvres-bouteilles',
                 text: t('wood.gallery.ouvres-bouteillesText'),
                 badge: 'Artisanat'
               },
               {
-                src: '/images/bois-epoxy/galerie/IMG_3279.JPEG',
+                src: '/images/bois-epoxy/galerie/IMG_3290.JPEG',
                 alt: t('wood.gallery.charcuterieBoardAlt'),
                 title: 'Planches à charcuterie en époxy',
-                category: 'boards',
+                category: 'Planches & Art de la table',
                 categoryLabel: 'Planches',
                 text: 'époxy',
                 badge: 'Usage Quotidien'
               },
               {
-                src: '/images/bois-epoxy/galerie/IMG_3288.JPEG',
+                src: '/images/bois-epoxy/galerie/IMG_3610.JPEG',
                 alt: t('wood.gallery.charcuterieBoardAlt'),
-                title: 'Plateau de Présentation Bois Brut',
-                category: 'boards',
+                title: t('wood.gallery.charcuterieBoardText'),
+                category: 'Planches & Art de la table',
                 categoryLabel: 'Planches',
                 text: 'Mise en valeur du veinage naturel',
                 badge: 'Pièce Unique'
               },
               {
-                src: '/images/bois-epoxy/galerie/IMG_3289.JPEG',
+                src: '/images/bois-epoxy/galerie/IMG_3625.JPEG',
                 alt: t('wood.gallery.cuttingBoardAlt'),
-                title: 'Planche Gourmande sur Mesure',
-                category: 'boards',
+                title: t('wood.gallery.cuttingBoardText'),
+                category: 'Planches & Art de la table',
+                categoryLabel: 'Cuisine',
+                text: 'Finition Protectrice & Alimentaire',
+                badge: 'Sur Mesure'
+              },
+                            {
+                src: '/images/bois-epoxy/galerie/IMG_0770.png',
+                alt: t('wood.gallery.cuttingBoardAlt'),
+                title: t('wood.gallery.cuttingBoardText'),
+                category: 'Planches & Art de la table',
+                categoryLabel: 'Cuisine',
+                text: 'Finition Protectrice & Alimentaire',
+                badge: 'Sur Mesure'
+              },
+              
+              {
+                src: '/images/bois-epoxy/galerie/IMG_3293.JPEG',
+                alt: t('wood.gallery.accessoriesAlt'),
+                title: 'Accessoire Décoratif Époxy',
+                category: 'Planches & Art de la table',
+                categoryLabel: 'Planches',
+                text: 'Incrustations Subtiles & Polissage',
+                badge: 'Atelier BREDDY'
+              },
+              {
+                src: '/images/bois-epoxy/galerie/IMG_3288.JPEG',
+                alt: t('wood.gallery.charcuterieBoardAlt'),
+                title: t('wood.gallery.charcuterieBoardText'),
+                category: 'Planches & Art de la table',
+                categoryLabel: 'Planches',
+                text: 'Mise en valeur du veinage naturel',
+                badge: 'Pièce Unique'
+              },
+              {
+                src: '/images/bois-epoxy/galerie/IMG_3701.JPEG',
+                alt: t('wood.gallery.cuttingBoardAlt'),
+                title: t('wood.gallery.cuttingBoardText'),
+                category: 'Planches & Art de la table',
                 categoryLabel: 'Cuisine',
                 text: 'Finition Protectrice & Alimentaire',
                 badge: 'Sur Mesure'
               },
               {
-                src: '/images/bois-epoxy/galerie/IMG_3294.JPEG',
+                src: '/images/bois-epoxy/galerie/IMG_2547.JPEG',
                 alt: t('wood.gallery.cuttingBoardAlt'),
-                title: 'Planche à Découper en Noyer Noble',
-                category: 'boards',
-                categoryLabel: 'Planches',
-                text: 'Incrustations Subtiles & Polissage',
-                badge: 'Atelier BREDDY'
+                title: t('wood.gallery.cuttingBoardText'),
+                category: 'Planches & Art de la table',
+                categoryLabel: 'Cuisine',
+                text: 'Finition Protectrice & Alimentaire',
+                badge: 'Sur Mesure'
               },
-              
               {
-                src: '/images/bois-epoxy/galerie/IMG_3705.JPEG',
+                src: '/images/bois-epoxy/galerie/IMG_3270.JPEG',
+                alt: t('wood.gallery.ouvres-bouteillesTitle'),
+                
+                title: t('wood.gallery.ouvres-bouteillesTitle'),
+                category: 'Planches & Art de la table',
+                categoryLabel: 'Ouvres-bouteilles',
+                text: t('wood.gallery.ouvres-bouteillesText'),
+                badge: 'Artisanat'
+              },
+
+              {
+                src: '/images/bois-epoxy/galerie/IMG_3294.JPEG',
                 alt: t('wood.gallery.accessoriesAlt'),
                 title: 'Accessoire Décoratif Époxy',
-                category: 'jewelry',
+                category: 'Décoration & Accessoires',
                 categoryLabel: 'Accessoires',
                 text: 'Finition Fine & Polissage Artisanal',
                 badge: 'Pièce Unique'
@@ -193,7 +250,7 @@ useHead(() => ({
                 src: '/images/bois-epoxy/galerie/IMG_3637.JPEG',
                 alt: t('wood.gallery.jewelryAlt'),
                 title: t('wood.gallery.jewelryTitle'),
-                category: 'jewelry',
+                category: 'Décoration & Accessoires',
                 categoryLabel: 'Bijoux',
                 text: t('wood.gallery.jewelryText'),
                 badge: 'Fait Main',
@@ -203,7 +260,7 @@ useHead(() => ({
                 src: '/images/bois-epoxy/galerie/IMG_3643.JPEG',
                 alt: t('wood.gallery.accessoriesAlt'),
                 title: t('wood.gallery.accessoriesTitle'),
-                category: 'jewelry',
+                category: 'Décoration & Accessoires',
                 categoryLabel: 'Accessoires',
                 text: t('wood.gallery.accessoriesText'),
                 badge: 'Création Unique'
@@ -211,8 +268,8 @@ useHead(() => ({
               {
                 src: '/images/bois-epoxy/galerie/IMG_3642.JPEG',
                 alt: t('wood.gallery.jewelryAlt'),
-                title: 'Collection de Bijoux Bois & Résine',
-                category: 'jewelry',
+                title: 'Collection de Bijoux Résine',
+                category: 'Décoration & Accessoires',
                 categoryLabel: 'Bijoux',
                 text: 'Variations de Teintes & Profondeur',
                 badge: 'Granby'
@@ -233,6 +290,7 @@ useHead(() => ({
           <p>{{ t('wood.material.p1') }}</p>
           <p>{{ t('wood.material.p2') }}</p>
           <p>{{ t('wood.material.p3') }}</p>
+          <p>{{ t('wood.material.p4') }}</p>
         </div>
       </div>
     </section>
