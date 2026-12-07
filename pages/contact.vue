@@ -10,7 +10,7 @@ useSeoMeta({
   ogTitle: () => t('seo.contact.title'),
   ogDescription: () => t('seo.contact.description'),
   ogType: 'website',
-  ogImage: `${siteUrl}/images/accueil/realisation-table.PNG`,
+  ogImage: `${siteUrl}/images/accueil/contact.png`,
   twitterCard: 'summary_large_image'
 })
 
@@ -19,7 +19,7 @@ useHead(() => ({ htmlAttrs: { lang: locale.value }, link: [{ rel: 'canonical', h
 
 <template>
   <div>
-    <PageHero :eyebrow="t('contact.hero.eyebrow')" :title="t('contact.hero.title')" :description="t('contact.hero.description')" image="/images/accueil/realisation-table.PNG" :image-alt="t('contact.hero.imageAlt')" compact />
+    <PageHero :eyebrow="t('contact.hero.eyebrow')" :title="t('contact.hero.title')" :description="t('contact.hero.description')" image="/images/accueil/contact.png" :image-alt="t('contact.hero.imageAlt')" compact />
 
     <section class="bg-breddy-ivory py-24 md:py-32">
       <div class="breddy-container grid gap-14 md:grid-cols-[.7fr_1.3fr] md:gap-24">

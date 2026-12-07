@@ -5,7 +5,7 @@ export interface GalleryItem {
   src: string
   alt: string
   title: string
-  category?: 'bois&epoxy' | 'soudure&metal' | 'conception 3d' 
+  category?: string
   categoryLabel?: string
   text?: string
   badge?: string
@@ -16,11 +16,15 @@ interface Props {
   items: GalleryItem[]
   dark?: boolean
   showFilters?: boolean
+  allLabel?: string
+  categoryLabels?: Record<string, string>
 }
 
 const props = withDefaults(defineProps<Props>(), {
   dark: true,
   showFilters: true,
+  allLabel: undefined,
+  categoryLabels: undefined,
 })
 
 const selectedCategory = ref<string>('all')
@@ -34,7 +38,7 @@ const categories = computed(() => {
   const isEn = locale.value === 'en'
   // base categories (navigation menu)
   const base = [
-    { id: 'all', label: isEn ? 'All Works' : 'Toutes les créations' },
+    { id: 'all', label: props.allLabel || (isEn ? 'All Works' : 'Toutes les créations') },
     { id: 'wood&epoxy', label: isEn ? 'Wood & epoxy' : 'Bois & époxy' },
     { id: 'soudure&metal', label: isEn ? 'Welding & metal' : 'Soudure & métal' },
     { id: 'conception 3d', label: isEn ? '3D Design' : 'Conception 3D' },
@@ -50,7 +54,7 @@ const categories = computed(() => {
   })
   // add extra categories
   extraIds.forEach(id => {
-    filteredBase.push({ id, label: id })
+    filteredBase.push({ id, label: props.categoryLabels?.[id] || id })
   })
   return filteredBase
 })

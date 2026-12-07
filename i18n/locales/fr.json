@@ -31,7 +31,7 @@
   },
   "common": {
     "discover": "Découvrir",
-    "request": "Parler de ton projet"
+    "request": "Parler de ma projet"
   },
   "home": {
     "hero": {
@@ -163,8 +163,8 @@
     },
     "cta": {
       "eyebrow": "Projet sur mesure",
-      "title": "Vous avez une combinaison de bois, une couleur ou un effet en tête?",
-      "description": "Présentez-nous votre idée et voyons ensemble comment lui donner forme."
+      "title": "Vous avez vu une combinaison de bois, une couleur ou un effet qui vous inspire?",
+      "description": "Présentez-nous votre idée et voyons ensemble comment lui donner vie."
     }
   },
   "metal": {
@@ -222,9 +222,30 @@
     },
     "gallery": {
       "eyebrow": "Galerie",
-      "title": "Conception, prototype et résultat final.",
-      "text": "La structure de la galerie est prête. Les captures de conception, prototypes et pièces imprimées seront ajoutés ici au fur et à mesure.",
-      "placeholderAlt": "Emplacement réservé à une photo de conception ou d’impression 3D"
+      "title": "De l’idée à l’objet",
+      "text": "Découvrez nos esquisses de modélisation 3D et les pièces concrètes réalisées à l’atelier.",
+      "placeholderAlt": "Emplacement réservé à une photo de conception ou d’impression 3D",
+      "filters": {
+        "all": "Tous les projets",
+        "conception": "Conception",
+        "realisations": "Réalisations"
+      },
+      "conceptionTag": "Conception · Esquisse 3D",
+      "realisationTag": "Réalisation · Pièce finie",
+      "adresseTitle": "Adresse 3D sur mesure",
+      "adresseAlt": "Numéro d’adresse personnalisé en 3D",
+      "campingTitle": "Couverts de camping",
+      "campingAlt": "Couverts de camping conçus et imprimés en 3D",
+      "octaneTitle": "Pièce Octane",
+      "octaneAlt": "Modèle et pièce imprimée Octane en 3D",
+      "shooterTitle": "Plateau de shooter",
+      "shooterAlt": "Plateau de shooter personnalisé conçu en 3D",
+      "scieTitle": "Pièce pour scie à ruban",
+      "scieAlt": "Pièce technique de remplacement pour scie à ruban",
+      "porteClesTitle": "Porte-clés en résine",
+      "porteClesAlt": "Porte-clés personnalisé en résine et impression 3D",
+      "customTitle": "Impression 3D sur mesure",
+      "customAlt": "Pièce fonctionnelle imprimée en 3D à l’atelier"
     },
     "printing": {
       "eyebrow": "Impression 3D au-delà du prototype",

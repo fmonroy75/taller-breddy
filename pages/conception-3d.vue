@@ -10,7 +10,7 @@ useSeoMeta({
   ogTitle: () => t('seo.threed.title'),
   ogDescription: () => t('seo.threed.description'),
   ogType: 'website',
-  ogImage: `${siteUrl}/images/conception-3d/hero/conception-technique.svg`,
+  ogImage: `${siteUrl}/images/conception-3d/hero/hero.png`,
   twitterCard: 'summary_large_image'
 })
 
@@ -19,7 +19,7 @@ useHead(() => ({ htmlAttrs: { lang: locale.value }, link: [{ rel: 'canonical', h
 
 <template>
   <div>
-    <PageHero :eyebrow="t('threed.hero.eyebrow')" :title="t('threed.hero.title')" :description="t('threed.hero.description')" image="/images/conception-3d/hero/conception-technique.svg" :image-alt="t('threed.hero.imageAlt')" />
+    <PageHero :eyebrow="t('threed.hero.eyebrow')" :title="t('threed.hero.title')" :description="t('threed.hero.description')" image="/images/conception-3d/hero/hero.png" :image-alt="t('threed.hero.imageAlt')" />
 
     <section class="bg-breddy-ivory py-24 md:py-32">
       <div class="breddy-container">
@@ -37,8 +37,126 @@ useHead(() => ({ htmlAttrs: { lang: locale.value }, link: [{ rel: 'canonical', h
     <section class="bg-breddy-charcoal py-24 text-breddy-ivory md:py-32">
       <div class="breddy-container">
         <SectionIntro :eyebrow="t('threed.gallery.eyebrow')" :title="t('threed.gallery.title')" :text="t('threed.gallery.text')" dark />
-        <div class="mt-14 grid gap-5 md:grid-cols-3">
-          <img v-for="src in ['/images/conception-3d/galerie/IMG_3681.JPEG','/images/conception-3d/galerie/IMG_3666.JPEG','/images/conception-3d/galerie/photo-a-ajouter-03.svg']" :key="src" :src="useAssetPath(src)" :alt="t('threed.gallery.placeholderAlt')" class="aspect-[4/3] w-full object-cover" loading="lazy">
+        <div class="mt-14">
+          <GalleryGrid
+            dark
+            show-filters
+            :all-label="t('threed.gallery.filters.all')"
+            :category-labels="{
+              conception: t('threed.gallery.filters.conception'),
+              realisations: t('threed.gallery.filters.realisations')
+            }"
+            :items="[
+              /* Conception */
+              {
+                src: '/images/conception-3d/galerie/Adresse 3D esquisse.jpg',
+                alt: t('threed.gallery.adresseAlt'),
+                title: t('threed.gallery.adresseTitle'),
+                category: 'conception',
+                categoryLabel: t('threed.gallery.filters.conception'),
+                text: t('threed.gallery.conceptionTag')
+              },
+              {
+                src: '/images/conception-3d/galerie/Couvert camping esquisse.jpg',
+                alt: t('threed.gallery.campingAlt'),
+                title: t('threed.gallery.campingTitle'),
+                category: 'conception',
+                categoryLabel: t('threed.gallery.filters.conception'),
+                text: t('threed.gallery.conceptionTag')
+              },
+              {
+                src: '/images/conception-3d/galerie/Octane esquisse.jpg',
+                alt: t('threed.gallery.octaneAlt'),
+                title: t('threed.gallery.octaneTitle'),
+                category: 'conception',
+                categoryLabel: t('threed.gallery.filters.conception'),
+                text: t('threed.gallery.conceptionTag')
+              },
+              {
+                src: '/images/conception-3d/galerie/Plateau de shooter esquisse.jpg',
+                alt: t('threed.gallery.shooterAlt'),
+                title: t('threed.gallery.shooterTitle'),
+                category: 'conception',
+                categoryLabel: t('threed.gallery.filters.conception'),
+                text: t('threed.gallery.conceptionTag')
+              },
+              
+              {
+                src: '/images/conception-3d/galerie/Couvert camping image complète.jpg',
+                alt: t('threed.gallery.campingAlt'),
+                title: t('threed.gallery.campingTitle'),
+                category: 'conception',
+                categoryLabel: t('threed.gallery.filters.realisations'),
+                text: t('threed.gallery.realisationTag')
+              },
+              {
+                src: '/images/conception-3d/galerie/Octane Image complète.jpg',
+                alt: t('threed.gallery.octaneAlt'),
+                title: t('threed.gallery.octaneTitle'),
+                category: 'conception',
+                categoryLabel: t('threed.gallery.filters.realisations'),
+                text: t('threed.gallery.realisationTag')
+              },
+              {
+                src: '/images/conception-3d/galerie/Plateau shooter image complète.jpg',
+                alt: t('threed.gallery.shooterAlt'),
+                title: t('threed.gallery.shooterTitle'),
+                category: 'conception',
+                categoryLabel: t('threed.gallery.filters.realisations'),
+                text: t('threed.gallery.realisationTag')
+              },
+              {
+                src: '/images/conception-3d/galerie/Scie à ruban image complète.jpg',
+                alt: t('threed.gallery.scieAlt'),
+                title: t('threed.gallery.scieTitle'),
+                category: 'conception',
+                categoryLabel: t('threed.gallery.filters.realisations'),
+                text: t('threed.gallery.realisationTag')
+              },
+              {
+                src: '/images/conception-3d/galerie/Scie à ruban esquisse.jpg',
+                alt: t('threed.gallery.scieAlt'),
+                title: t('threed.gallery.scieTitle'),
+                category: 'conception',
+                categoryLabel: t('threed.gallery.filters.conception'),
+                text: t('threed.gallery.conceptionTag')
+              },
+              /* Réalisations */
+              {
+                src: '/images/conception-3d/galerie/Adresse 3D image complète.jpg',
+                alt: t('threed.gallery.adresseAlt'),
+                title: t('threed.gallery.adresseTitle'),
+                category: 'realisations',
+                categoryLabel: t('threed.gallery.filters.realisations'),
+                text: t('threed.gallery.realisationTag')
+              },
+              
+              {
+                src: '/images/conception-3d/galerie/IMG_3666.jpeg',
+                alt: t('threed.gallery.customAlt'),
+                title: t('threed.gallery.customTitle'),
+                category: 'realisations',
+                categoryLabel: t('threed.gallery.filters.realisations'),
+                text: t('threed.gallery.realisationTag')
+              },
+              {
+                src: '/images/conception-3d/galerie/IMG_3668.jpeg',
+                alt: t('threed.gallery.customAlt'),
+                title: t('threed.gallery.customTitle'),
+                category: 'realisations',
+                categoryLabel: t('threed.gallery.filters.realisations'),
+                text: t('threed.gallery.realisationTag')
+              },
+              {
+                src: '/images/conception-3d/galerie/IMG_3681.jpeg',
+                alt: t('threed.gallery.customAlt'),
+                title: t('threed.gallery.customTitle'),
+                category: 'realisations',
+                categoryLabel: t('threed.gallery.filters.realisations'),
+                text: t('threed.gallery.realisationTag')
+              }
+            ]"
+          />
         </div>
       </div>
     </section>

@@ -31,7 +31,7 @@
   },
   "common": {
     "discover": "Discover",
-    "request": "Discuss your project"
+    "request": "Discuss my project"
   },
   "home": {
     "hero": {
@@ -159,7 +159,8 @@
     },
     "cta": {
       "eyebrow": "Custom project",
-      "title": "Have a wood combination, colour or effect in mind?"
+      "title": "Have you seen a combination of wood, a color, or an effect that inspires you?", 
+      "description": "Share your idea with us and let's see together how to make it happen."
     }
   },
   "metal": {
@@ -217,9 +218,30 @@
     },
     "gallery": {
       "eyebrow": "Gallery",
-      "title": "Design, prototype and final result.",
-      "text": "The gallery structure is ready. Design captures, prototypes and printed parts will be added as they become available.",
-      "placeholderAlt": "Reserved space for a 3D design or printing photo"
+      "title": "From idea to object.",
+      "text": "Explore our 3D modelling sketches alongside the finished parts fabricated in our workshop.",
+      "placeholderAlt": "Reserved space for a 3D design or printing photo",
+      "filters": {
+        "all": "All Projects",
+        "conception": "Design",
+        "realisations": "Realizations"
+      },
+      "conceptionTag": "Design · 3D Sketch",
+      "realisationTag": "Realization · Finished Part",
+      "adresseTitle": "Custom 3D House Address",
+      "adresseAlt": "Custom 3D-designed house address numbers",
+      "campingTitle": "Camping Cutlery",
+      "campingAlt": "Custom 3D-designed and printed camping cutlery",
+      "octaneTitle": "Octane Part",
+      "octaneAlt": "Octane 3D model and printed component",
+      "shooterTitle": "Shooter Tray",
+      "shooterAlt": "Custom 3D-designed shooter serving tray",
+      "scieTitle": "Bandsaw Replacement Part",
+      "scieAlt": "Custom 3D technical replacement part for a bandsaw",
+      "porteClesTitle": "Resin Keychain",
+      "porteClesAlt": "Custom resin and 3D-printed keychain",
+      "customTitle": "Custom 3D Printed Part",
+      "customAlt": "Functional 3D-printed part produced in our workshop"
     },
     "printing": {
       "eyebrow": "3D printing beyond prototyping",
