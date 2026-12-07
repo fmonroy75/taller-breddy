@@ -43,6 +43,52 @@ useHead(() => ({
       </div>
     </section>
 
+    <section class="border-b border-white/10 bg-breddy-dark py-24 text-breddy-ivory md:py-32">
+      <div class="breddy-container grid gap-14 lg:grid-cols-[1fr_1.08fr] lg:items-center lg:gap-16">
+        <div>
+          <p class="eyebrow text-breddy-bronze">{{ t('wood.cnc.eyebrow') }}</p>
+          <h2 class="mt-6 text-4xl font-semibold leading-[1.03] tracking-[-.035em] md:text-6xl">
+            {{ t('wood.cnc.title') }}
+          </h2>
+          <div class="mt-8 max-w-xl space-y-6 text-sm leading-7 text-breddy-stone md:text-base">
+            <p>{{ t('wood.cnc.p1') }}</p>
+            <p>{{ t('wood.cnc.p2') }}</p>
+            <p>{{ t('wood.cnc.p3') }}</p>
+          </div>
+        </div>
+
+        <div class="grid gap-5 sm:grid-cols-2">
+          <figure class="group overflow-hidden border border-white/10 bg-breddy-charcoal">
+            <div class="aspect-square overflow-hidden">
+              <img
+                :src="useAssetPath('/images/bois-epoxy/galerie/IMG.1021.png')"
+                :alt="t('wood.cnc.img1Alt')"
+                class="h-full w-full scale-[1.06] object-cover object-[42%_48%] transition duration-700 group-hover:scale-[1.12]"
+                loading="lazy"
+              >
+            </div>
+            <figcaption class="border-t border-white/10 px-4 py-3 text-[10px] font-medium uppercase tracking-[.18em] text-breddy-stone">
+              {{ t('wood.cnc.img1Caption') }}
+            </figcaption>
+          </figure>
+
+          <figure class="group overflow-hidden border border-white/10 bg-breddy-charcoal">
+            <div class="aspect-square overflow-hidden">
+              <img
+                :src="useAssetPath('/images/bois-epoxy/galerie/IMG_4029.jpeg')"
+                :alt="t('wood.cnc.img2Alt')"
+                class="h-full w-full scale-[1.16] object-cover object-[52%_54%] transition duration-700 group-hover:scale-[1.22]"
+                loading="lazy"
+              >
+            </div>
+            <figcaption class="border-t border-white/10 px-4 py-3 text-[10px] font-medium uppercase tracking-[.18em] text-breddy-stone">
+              {{ t('wood.cnc.img2Caption') }}
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
     <!-- Luxury Craftsmanship Portfolio Section -->
     <section class="bg-breddy-charcoal py-24 text-breddy-ivory md:py-32">
       <div class="breddy-container">

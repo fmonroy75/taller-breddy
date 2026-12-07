@@ -113,6 +113,17 @@
         { "title": "Restorations", "text": "Preparation, sanding and finishing to transform an existing piece." }
       ]
     },
+    "cnc": {
+      "eyebrow": "CNC Engraving",
+      "title": "CNC engraving and custom creation.",
+      "p1": "CNC machining and engraving deliver high precision, whether personalizing a creation or fabricating a custom piece.",
+      "p2": "Names, logos, lettering, patterns, cutouts and custom shapes: this technology opens up a wide range of possibilities, whether for a decorative project, a functional part or a fully personalized creation.",
+      "p3": "These processes can also be combined with other workshop techniques, especially woodworking and epoxy, to carry out projects tailored to each client's needs.",
+      "img1Alt": "Precision CNC engraving in progress on wood and epoxy resin",
+      "img1Caption": "CNC machining & engraving",
+      "img2Alt": "Custom wood and epoxy piece personalized with CNC engraving",
+      "img2Caption": "Custom wood & epoxy creation"
+    },
     "gallery": {
       "eyebrow": "Creations Gallery",
       "title": "Exceptional custom-made realizations.",
