@@ -10,7 +10,7 @@ useSeoMeta({
   ogTitle: () => t('seo.wood.title'),
   ogDescription: () => t('seo.wood.description'),
   ogType: 'website',
-  ogImage: `${siteUrl}/images/bois-epoxy/hero/portada.png`,
+  ogImage: `${siteUrl}/images/bois-epoxy/hero/portada.PNG`,
   twitterCard: 'summary_large_image'
 })
 
@@ -26,7 +26,7 @@ useHead(() => ({
       :eyebrow="t('wood.hero.eyebrow')"
       :title="t('wood.hero.title')"
       :description="t('wood.hero.description')"
-      image="/images/bois-epoxy/hero/portada.png"
+      image="/images/bois-epoxy/hero/portada.PNG"
       :image-alt="t('wood.hero.imageAlt')"
     />
 
