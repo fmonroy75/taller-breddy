@@ -116,15 +116,15 @@
       ]
     },
     "cnc": {
-      "eyebrow": "Gravure CNC",
-      "title": "Gravure CNC et création personnalisée.",
-      "p1": "L’usinage et la gravure CNC offrent une grande précision, autant pour personnaliser une réalisation que pour fabriquer une pièce sur mesure.",
+      "eyebrow": "Gravure & Usinage CNC",
+      "title": "La précision au service de la création.",
+      "p1": "La gravure et l’usinage CNC permettent de travailler le bois avec précision, autant pour personnaliser une réalisation que pour fabriquer une pièce sur mesure.",
       "p2": "Noms, logos, inscriptions, motifs, découpes et formes particulières : cette technologie offre de nombreuses possibilités, qu’il s’agisse d’un projet décoratif, d’une pièce fonctionnelle ou d’une création entièrement personnalisée.",
       "p3": "Ces procédés peuvent également être combinés à d’autres techniques de l’atelier, notamment au travail du bois et à l’époxy, afin de réaliser des projets adaptés aux besoins de chacun.",
       "img1Alt": "Gravure CNC de précision sur bois et résine époxy en cours de réalisation",
-      "img1Caption": "Usinage & gravure CNC",
+      "img1Caption": "Gravure CNC",
       "img2Alt": "Pièce en bois et époxy personnalisée par gravure CNC",
-      "img2Caption": "Création personnalisée bois & époxy"
+      "img2Caption": "Création personnalisée"
     },
     "gallery": {
       "eyebrow": "Galerie de créations",

@@ -43,45 +43,45 @@ useHead(() => ({
       </div>
     </section>
 
-    <section class="border-b border-white/10 bg-breddy-dark py-24 text-breddy-ivory md:py-32">
-      <div class="breddy-container grid gap-14 lg:grid-cols-[1fr_1.08fr] lg:items-center lg:gap-16">
+    <section class="border-t border-breddy-stone/45 bg-breddy-ivory py-24 text-breddy-charcoal md:py-32">
+      <div class="breddy-container grid gap-14 lg:grid-cols-[.95fr_1.05fr] lg:items-center lg:gap-16">
         <div>
           <p class="eyebrow text-breddy-bronze">{{ t('wood.cnc.eyebrow') }}</p>
           <h2 class="mt-6 text-4xl font-semibold leading-[1.03] tracking-[-.035em] md:text-6xl">
             {{ t('wood.cnc.title') }}
           </h2>
-          <div class="mt-8 max-w-xl space-y-6 text-sm leading-7 text-breddy-stone md:text-base">
+          <div class="mt-8 max-w-xl space-y-6 text-sm leading-7 text-breddy-dark/75 md:text-base">
             <p>{{ t('wood.cnc.p1') }}</p>
             <p>{{ t('wood.cnc.p2') }}</p>
             <p>{{ t('wood.cnc.p3') }}</p>
           </div>
         </div>
 
-        <div class="grid gap-5 sm:grid-cols-2">
-          <figure class="group overflow-hidden border border-white/10 bg-breddy-charcoal">
-            <div class="aspect-square overflow-hidden">
+        <div class="grid gap-5">
+          <figure class="group relative overflow-hidden rounded-xl border border-breddy-stone/50 bg-breddy-charcoal shadow-md">
+            <div class="aspect-[16/9] overflow-hidden">
               <img
                 :src="useAssetPath('/images/bois-epoxy/galerie/IMG.1021.png')"
                 :alt="t('wood.cnc.img1Alt')"
-                class="h-full w-full scale-[1.06] object-cover object-[42%_48%] transition duration-700 group-hover:scale-[1.12]"
+                class="h-full w-full scale-[1.06] object-cover object-[42%_50%] transition duration-700 group-hover:scale-[1.11]"
                 loading="lazy"
               >
             </div>
-            <figcaption class="border-t border-white/10 px-4 py-3 text-[10px] font-medium uppercase tracking-[.18em] text-breddy-stone">
+            <figcaption class="pointer-events-none absolute bottom-4 left-4 rounded-full border border-white/15 bg-breddy-charcoal/85 px-4 py-1.5 text-[10px] font-semibold uppercase tracking-[.18em] text-breddy-ivory backdrop-blur-sm">
               {{ t('wood.cnc.img1Caption') }}
             </figcaption>
           </figure>
 
-          <figure class="group overflow-hidden border border-white/10 bg-breddy-charcoal">
-            <div class="aspect-square overflow-hidden">
+          <figure class="group relative overflow-hidden rounded-xl border border-breddy-stone/50 bg-breddy-charcoal shadow-md">
+            <div class="aspect-[16/9] overflow-hidden">
               <img
                 :src="useAssetPath('/images/bois-epoxy/galerie/IMG_4029.jpeg')"
                 :alt="t('wood.cnc.img2Alt')"
-                class="h-full w-full scale-[1.16] object-cover object-[52%_54%] transition duration-700 group-hover:scale-[1.22]"
+                class="h-full w-full scale-[1.3] object-cover object-[52%_54%] transition duration-700 group-hover:scale-[1.36]"
                 loading="lazy"
               >
             </div>
-            <figcaption class="border-t border-white/10 px-4 py-3 text-[10px] font-medium uppercase tracking-[.18em] text-breddy-stone">
+            <figcaption class="pointer-events-none absolute bottom-4 left-4 rounded-full border border-white/15 bg-breddy-charcoal/85 px-4 py-1.5 text-[10px] font-semibold uppercase tracking-[.18em] text-breddy-ivory backdrop-blur-sm">
               {{ t('wood.cnc.img2Caption') }}
             </figcaption>
           </figure>
