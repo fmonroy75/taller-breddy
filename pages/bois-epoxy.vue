@@ -339,6 +339,80 @@ useHead(() => ({
           <p>{{ t('wood.material.p4') }}</p>
         </div>
       </div>
+
+      <div class="breddy-container mt-20 border-t border-breddy-stone/45 pt-20">
+        <div class="grid gap-10 md:grid-cols-2 md:gap-24">
+          <div>
+            <p class="eyebrow text-breddy-bronze">{{ t('wood.material.restoration.eyebrow') }}</p>
+            <h3 class="mt-5 text-3xl font-semibold leading-[1.05] tracking-[-.03em] md:text-5xl">
+              {{ t('wood.material.restoration.title') }}
+            </h3>
+          </div>
+          <div class="space-y-6 text-sm leading-7 text-breddy-dark/75 md:text-base">
+            <p class="font-medium text-breddy-dark">{{ t('wood.material.restoration.p1') }}</p>
+            <p>{{ t('wood.material.restoration.p2') }}</p>
+          </div>
+        </div>
+
+        <div class="mt-14 grid items-center gap-6 md:grid-cols-[1fr_1fr_auto_1fr]">
+          <figure class="group overflow-hidden border border-breddy-stone/50 bg-white">
+            <div class="relative aspect-[3/4] overflow-hidden">
+              <img
+                :src="useAssetPath('/images/bois-epoxy/galerie/IMG.5020.png')"
+                :alt="t('wood.material.restoration.img1Alt')"
+                class="h-full w-full object-cover transition duration-700 group-hover:scale-105"
+                loading="lazy"
+              >
+              <span class="absolute left-3 top-3 border border-white/20 bg-breddy-charcoal/85 px-3 py-1 text-[9px] font-semibold uppercase tracking-[.2em] text-breddy-ivory">
+                {{ t('wood.material.restoration.beforeLabel') }}
+              </span>
+            </div>
+            <figcaption class="border-t border-breddy-stone/40 px-4 py-3 text-[10px] font-medium uppercase tracking-[.16em] text-breddy-dark/70">
+              {{ t('wood.material.restoration.img1Caption') }}
+            </figcaption>
+          </figure>
+
+          <figure class="group overflow-hidden border border-breddy-stone/50 bg-white">
+            <div class="relative aspect-[3/4] overflow-hidden">
+              <img
+                :src="useAssetPath('/images/bois-epoxy/galerie/IMG.5022.png')"
+                :alt="t('wood.material.restoration.img2Alt')"
+                class="h-full w-full object-cover transition duration-700 group-hover:scale-105"
+                loading="lazy"
+              >
+              <span class="absolute left-3 top-3 border border-white/20 bg-breddy-charcoal/85 px-3 py-1 text-[9px] font-semibold uppercase tracking-[.2em] text-breddy-ivory">
+                {{ t('wood.material.restoration.beforeLabel') }}
+              </span>
+            </div>
+            <figcaption class="border-t border-breddy-stone/40 px-4 py-3 text-[10px] font-medium uppercase tracking-[.16em] text-breddy-dark/70">
+              {{ t('wood.material.restoration.img2Caption') }}
+            </figcaption>
+          </figure>
+
+          <div class="flex items-center justify-center py-2">
+            <span class="inline-flex h-11 w-11 items-center justify-center rounded-full border border-breddy-bronze/60 bg-breddy-ivory text-xs font-semibold tracking-[.18em] text-breddy-bronze">
+              {{ t('wood.material.restoration.vsLabel') }}
+            </span>
+          </div>
+
+          <figure class="group overflow-hidden border border-breddy-bronze/60 bg-white shadow-sm">
+            <div class="relative aspect-[3/4] overflow-hidden">
+              <img
+                :src="useAssetPath('/images/bois-epoxy/galerie/IMG_5025.png')"
+                :alt="t('wood.material.restoration.img3Alt')"
+                class="h-full w-full object-cover transition duration-700 group-hover:scale-105"
+                loading="lazy"
+              >
+              <span class="absolute left-3 top-3 bg-breddy-bronze px-3 py-1 text-[9px] font-semibold uppercase tracking-[.2em] text-breddy-ivory">
+                {{ t('wood.material.restoration.afterLabel') }}
+              </span>
+            </div>
+            <figcaption class="border-t border-breddy-bronze/30 px-4 py-3 text-[10px] font-semibold uppercase tracking-[.16em] text-breddy-bronze">
+              {{ t('wood.material.restoration.img3Caption') }}
+            </figcaption>
+          </figure>
+        </div>
+      </div>
     </section>
 
     <section class="bg-breddy-dark py-24 text-breddy-ivory md:py-32">

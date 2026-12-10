@@ -25,7 +25,7 @@
     "home": "Accueil",
     "wood": "Bois & Époxy",
     "metal": "Soudure & Métal",
-    "threed": "Conception 3D",
+    "threed": "Conception & Impression 3D",
     "contact": "Contact",
     "quote": "Demander une soumission"
   },
@@ -170,7 +170,22 @@
       "p1": "L’époxy n’a pas besoin d’être présente dans chaque projet. Le bois peut également être travaillé seul afin de mettre en valeur son aspect naturel et créer des réalisations aussi pratiques que décoratives.",
       "p2": "Lorsqu’elle est utilisée, la résine peut être transparente, colorée, opaque ou translucide. Elle peut remplir certaines parties du bois, créer un contraste ou devenir l’élément principal du design.",
       "p3": "Selon la réalisation, le bois et l’époxy peuvent aussi être combinés à du métal ou à des pièces imprimées en 3D lorsque le projet le demande.",
-      "p4": "C'est cette liberté qui permet de créer des projets qui sortent des modèles standart."
+      "p4": "C'est cette liberté qui permet de créer des projets qui sortent des modèles standart.",
+      "restoration": {
+        "eyebrow": "Avant et après",
+        "title": "Redonner vie plutôt que remplacer.",
+        "p1": "Le bois et l’époxy peuvent aussi être restaurés.",
+        "p2": "Selon l’état de la surface, différentes étapes de préparation, de sablage et de finition peuvent permettre de corriger l’usure et de transformer considérablement l’apparence d’une réalisation existante.",
+        "beforeLabel": "Avant",
+        "afterLabel": "Après",
+        "vsLabel": "VS",
+        "img1Alt": "Table en bois et époxy avant restauration avec marques d’usure",
+        "img1Caption": "État initial · Vue d’ensemble",
+        "img2Alt": "Détail des défauts et marques d’usure avant sablage et finition",
+        "img2Caption": "Défauts repérés avant restauration",
+        "img3Alt": "Table en bois et époxy restaurée avec finition lustrée",
+        "img3Caption": "Résultat final · Sablage et finition"
+      }
     },
     "cta": {
       "eyebrow": "Projet sur mesure",
