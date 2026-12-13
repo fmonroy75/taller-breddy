@@ -318,7 +318,10 @@
       "message": "Parlez-nous de votre projet",
       "note": "Photos, croquis ou références peuvent être transmis par courriel avec votre demande.",
       "submit": "Préparer ma demande",
-      "afterSubmit": "Votre demande de courriel a été préparée. Si votre logiciel de messagerie ne s’ouvre pas, écrivez-nous directement à breddy.atelier24{'@'}gmail.com."
+      "afterSubmit": "Votre demande de courriel a été préparée. Si votre logiciel de messagerie ne s’ouvre pas, écrivez-nous directement à breddy.atelier24{'@'}gmail.com.",
+      "email": "Courriel",
+      "success": "Votre message a été envoyé avec succès. Merci de nous avoir contactés !",
+      "error": "Une erreur est survenue. Veuillez réessayer."
     },
     "project": {
       "eyebrow": "Du premier échange à la réalisation",
