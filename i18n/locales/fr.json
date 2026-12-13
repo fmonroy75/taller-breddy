@@ -50,7 +50,7 @@
     "services": {
       "eyebrow": "Plusieurs savoir-faire",
       "title": "Un même atelier pour des projets qui ne rentrent pas dans une case.",
-      "text": "Une idée peut commencer par un croquis, prendre forme grâce à la conception 3D, puis être fabriquée, usinée ou gravée à la CNC. Bois, époxy, mméetal et impression 3D peuvent ensuite se combiner selon les besoins du projet.",
+      "text": "Une idée peut commencer par un croquis, prendre forme grâce à la conception 3D, puis être fabriquée, usinée ou gravée à la CNC. Bois, époxy, métal et impression 3D peuvent ensuite se combiner selon les besoins du projet.",
       "conception3d": {
         "number": "01",
         "title": "Conception & Impression 3D",
@@ -274,7 +274,7 @@
       "customAlt": "Pièce fonctionnelle imprimée en 3D à l’atelier"
     },
     "printing": {
-      "eyebrow": "Impression 3D au-delà du prototype",
+      "eyebrow": "L'impression 3D au-delà du prototype",
       "title": "Des pièces utiles, pas seulement des essais.",
       "p1": "L’impression 3D peut servir à fabriquer des pièces fonctionnelles, supports, adaptateurs, boîtiers, accessoires, pièces de remplacement, créations personnalisées et petites séries.",
       "p2": "Nous travaillons notamment avec le PLA, le PETG, l’ASA ainsi que le Nylon (fil de carbone). Le matériau est choisi selon l’utilisation de la pièce, son environnement et les caractéristiques recherchées."
@@ -311,6 +311,7 @@
       "project": "Type de projet",
       "projectPlaceholder": "Choisir une catégorie",
       "project3d": "Conception & impression 3D",
+      "projectCNC":"Usinage CNC & Gravure",
       "projectMetal": "Soudure & métal",
       "projectWood": "Bois & époxy",
       "projectOther": "Autre projet",

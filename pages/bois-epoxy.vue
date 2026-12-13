@@ -75,7 +75,7 @@ useHead(() => ({
           <figure class="group relative overflow-hidden rounded-xl border border-breddy-stone/50 bg-breddy-charcoal shadow-md">
             <div class="aspect-[16/9] overflow-hidden">
               <img
-                :src="useAssetPath('/images/bois-epoxy/galerie/IMG_4029.jpeg')"
+                :src="useAssetPath('/images/bois-epoxy/galerie/IMG_4029.JPEG')"
                 :alt="t('wood.cnc.img2Alt')"
                 class="h-full w-full scale-[1.3] object-cover object-[52%_54%] transition duration-700 group-hover:scale-[1.36]"
                 loading="lazy"

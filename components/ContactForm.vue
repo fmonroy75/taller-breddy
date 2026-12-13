@@ -44,6 +44,7 @@ function submitForm() {
       <select v-model="form.project" class="field-input" required>
         <option value="" disabled>{{ t('contact.form.projectPlaceholder') }}</option>
         <option value="Conception & impression 3D">{{ t('contact.form.project3d') }}</option>
+        <option value="Usinage CNC & Gravure">{{ t('contact.form.projectCNC') }}</option>
         <option value="Soudure & métal">{{ t('contact.form.projectMetal') }}</option>
         <option value="Bois & époxy">{{ t('contact.form.projectWood') }}</option>
         <option value="Autre">{{ t('contact.form.projectOther') }}</option>

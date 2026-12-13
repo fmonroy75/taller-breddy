@@ -270,7 +270,7 @@
       "customAlt": "Functional 3D-printed part produced in our workshop"
     },
     "printing": {
-      "eyebrow": "3D printing beyond prototyping",
+      "eyebrow": "The 3D printing beyond prototyping",
       "title": "Useful parts, not just tests.",
       "p1": "3D printing can be used for functional parts, supports, adapters, enclosures, accessories, replacement parts, custom creations and small production runs.",
       "p2": "We work with PLA, PETG, ASA and Nylon (carbon fibre). Material choice depends on the part’s use, environment and desired characteristics."
@@ -307,13 +307,16 @@
       "project": "Project type",
       "projectPlaceholder": "Choose a category",
       "project3d": "3D design & printing",
+      "projectCNC":"CNC Machining & Engraving",
       "projectMetal": "Welding & metal",
       "projectWood": "Wood & epoxy",
       "projectOther": "Other project",
       "message": "Tell us about your project",
       "note": "Photos, sketches or references can be sent by email with your request.",
-      "submit": "Prepare my request",
-      "afterSubmit": "Your email request has been prepared. If your email application does not open, contact us directly at breddy.atelier24{'@'}gmail.com."
+      "submit": "Send my request",
+      "sending": "Sending...",
+      "afterSubmit": "Your message has been sent. We will get back to you as soon as possible.",
+      "errorMessage": "An error occurred while sending. Please try again or email us directly at breddy.atelier24{'@'}gmail.com."
     },
     "project": {
       "eyebrow": "From first conversation to realization",
