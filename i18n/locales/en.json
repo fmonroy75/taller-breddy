@@ -273,7 +273,11 @@
       "eyebrow": "The 3D printing beyond prototyping",
       "title": "Useful parts, not just tests.",
       "p1": "3D printing can be used for functional parts, supports, adapters, enclosures, accessories, replacement parts, custom creations and small production runs.",
-      "p2": "We work with PLA, PETG, ASA and Nylon (carbon fibre). Material choice depends on the part’s use, environment and desired characteristics."
+      "p2": "We work with PLA, PETG, ASA and Nylon (carbon fibre). Material choice depends on the part’s use, environment and desired characteristics.",
+      "p3Title": "A hard-to-find part?",
+      "p3": "When a part is broken or no longer available, it may be possible to design a new version adapted to its use.",
+      "p4Title": "A single part or several?",
+      "p4": "3D printing makes it just as easy to produce a single part or several copies of the same model without needing to create a mould."
     },
     "cta": {
       "eyebrow": "Your idea",

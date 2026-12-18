@@ -170,6 +170,14 @@ useHead(() => ({ htmlAttrs: { lang: locale.value }, link: [{ rel: 'canonical', h
         <div class="space-y-8 text-sm leading-7 text-breddy-dark/75 md:text-base">
           <p>{{ t('threed.printing.p1') }}</p>
           <p>{{ t('threed.printing.p2') }}</p>
+          <div class="border-t border-breddy-stone/45 pt-7">
+            <h3 class="text-xl font-semibold tracking-[-.02em] text-breddy-charcoal">{{ t('threed.printing.p3Title') }}</h3>
+            <p class="mt-2">{{ t('threed.printing.p3') }}</p>
+          </div>
+          <div class="border-t border-breddy-stone/45 pt-7">
+            <h3 class="text-xl font-semibold tracking-[-.02em] text-breddy-charcoal">{{ t('threed.printing.p4Title') }}</h3>
+            <p class="mt-2">{{ t('threed.printing.p4') }}</p>
+          </div>
         </div>
       </div>
     </section>

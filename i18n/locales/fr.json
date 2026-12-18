@@ -277,7 +277,11 @@
       "eyebrow": "L'impression 3D au-delà du prototype",
       "title": "Des pièces utiles, pas seulement des essais.",
       "p1": "L’impression 3D peut servir à fabriquer des pièces fonctionnelles, supports, adaptateurs, boîtiers, accessoires, pièces de remplacement, créations personnalisées et petites séries.",
-      "p2": "Nous travaillons notamment avec le PLA, le PETG, l’ASA ainsi que le Nylon (fil de carbone). Le matériau est choisi selon l’utilisation de la pièce, son environnement et les caractéristiques recherchées."
+      "p2": "Nous travaillons notamment avec le PLA, le PETG, l’ASA ainsi que le Nylon (fil de carbone). Le matériau est choisi selon l’utilisation de la pièce, son environnement et les caractéristiques recherchées.",
+      "p3Title": "Une pièce difficile à trouver?",
+      "p3": "Lorsqu’une pièce est brisée ou n’est plus disponible, il peut être possible d’en concevoir une nouvelle version adaptée à son utilisation.",
+      "p4Title": "Une seule pièce ou plusieurs?",
+      "p4": "L’impression 3D permet aussi bien de fabriquer une pièce unique que plusieurs exemplaires d’un même modèle sans nécessiter la création d’un moule."
     },
     "cta": {
       "eyebrow": "Votre idée",
