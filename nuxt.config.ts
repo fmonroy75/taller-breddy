@@ -1,3 +1,5 @@
+
+
 export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
   devtools: { enabled: false },
@@ -39,8 +41,9 @@ export default defineNuxtConfig({
   },
 
   i18n: {
-    strategy: 'prefix',
+    strategy: 'prefix_except_default',
     defaultLocale: 'fr',
+    detectBrowserLanguage: false,
     locales: [
       { code: 'fr', name: 'Français', language: 'fr-CA', file: 'fr.json' },
       { code: 'en', name: 'English', language: 'en-CA', file: 'en.json' }
@@ -60,6 +63,12 @@ export default defineNuxtConfig({
         { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
         { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: 'anonymous' }
       ]
+    }
+  },
+
+  nitro: {
+    prerender: {
+      routes: ['/robots.txt', '/sitemap.xml', '/llms.txt']
     }
   },
 

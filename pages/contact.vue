@@ -1,20 +1,13 @@
 <script setup lang="ts">
-const { t, locale } = useI18n()
-const config = useRuntimeConfig()
-const siteUrl = String(config.public.siteUrl)
-const localePath = useLocalePath()
+const { t } = useI18n()
 
-useSeoMeta({
-  title: () => t('seo.contact.title'),
-  description: () => t('seo.contact.description'),
-  ogTitle: () => t('seo.contact.title'),
-  ogDescription: () => t('seo.contact.description'),
-  ogType: 'website',
-  ogImage: `${siteUrl}/images/accueil/contact.png`,
-  twitterCard: 'summary_large_image'
+usePageSeo({
+  titleKey: 'seo.contact.title',
+  descriptionKey: 'seo.contact.description',
+  path: '/contact',
+  imageAltKey: 'contact.hero.imageAlt',
+  pageType: 'ContactPage'
 })
-
-useHead(() => ({ htmlAttrs: { lang: locale.value }, link: [{ rel: 'canonical', href: `${siteUrl}${localePath('/contact')}` }] }))
 </script>
 
 <template>

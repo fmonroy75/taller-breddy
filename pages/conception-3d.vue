@@ -1,20 +1,19 @@
 <script setup lang="ts">
-const { t, locale } = useI18n()
-const config = useRuntimeConfig()
-const siteUrl = String(config.public.siteUrl)
+const { t } = useI18n()
 const localePath = useLocalePath()
 
-useSeoMeta({
-  title: () => t('seo.threed.title'),
-  description: () => t('seo.threed.description'),
-  ogTitle: () => t('seo.threed.title'),
-  ogDescription: () => t('seo.threed.description'),
-  ogType: 'website',
-  ogImage: `${siteUrl}/images/conception-3d/hero/hero.png`,
-  twitterCard: 'summary_large_image'
+usePageSeo({
+  titleKey: 'seo.threed.title',
+  descriptionKey: 'seo.threed.description',
+  path: '/conception-3d',
+  imageAltKey: 'threed.hero.imageAlt',
+  pageType: 'Service',
+  serviceName: 'Conception & Impression 3D',
+  faqItems: [
+    { questionKey: 'threed.printing.p3Title', answerKey: 'threed.printing.p3' },
+    { questionKey: 'threed.printing.p4Title', answerKey: 'threed.printing.p4' }
+  ]
 })
-
-useHead(() => ({ htmlAttrs: { lang: locale.value }, link: [{ rel: 'canonical', href: `${siteUrl}${localePath('/conception-3d')}` }] }))
 </script>
 
 <template>

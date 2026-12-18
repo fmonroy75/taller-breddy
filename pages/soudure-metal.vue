@@ -1,20 +1,15 @@
 <script setup lang="ts">
-const { t, locale } = useI18n()
-const config = useRuntimeConfig()
-const siteUrl = String(config.public.siteUrl)
+const { t } = useI18n()
 const localePath = useLocalePath()
 
-useSeoMeta({
-  title: () => t('seo.metal.title'),
-  description: () => t('seo.metal.description'),
-  ogTitle: () => t('seo.metal.title'),
-  ogDescription: () => t('seo.metal.description'),
-  ogType: 'website',
-  ogImage: `${siteUrl}/images/soudure-metal/hero/IMG_3138.JPEG`,
-  twitterCard: 'summary_large_image'
+usePageSeo({
+  titleKey: 'seo.metal.title',
+  descriptionKey: 'seo.metal.description',
+  path: '/soudure-metal',
+  imageAltKey: 'metal.hero.imageAlt',
+  pageType: 'Service',
+  serviceName: 'Soudure & Métal'
 })
-
-useHead(() => ({ htmlAttrs: { lang: locale.value }, link: [{ rel: 'canonical', href: `${siteUrl}${localePath('/soudure-metal')}` }] }))
 </script>
 
 <template>

@@ -1,44 +1,13 @@
 <script setup lang="ts">
-const { t, locale } = useI18n()
-const config = useRuntimeConfig()
-const siteUrl = String(config.public.siteUrl)
-const logoUrl = `${siteUrl}/images/brand/logo-breddy.png`
+const { t } = useI18n()
 const localePath = useLocalePath()
 
-useSeoMeta({
-  title: () => t('seo.home.title'),
-  description: () => t('seo.home.description'),
-  ogTitle: () => t('seo.home.title'),
-  ogDescription: () => t('seo.home.description'),
-  ogType: 'website',
-  ogImage: logoUrl,
-  twitterCard: 'summary_large_image'
+usePageSeo({
+  titleKey: 'seo.home.title',
+  descriptionKey: 'seo.home.description',
+  path: '/',
+  imageAltKey: 'home.hero.imageAlt'
 })
-
-useHead(() => ({
-  htmlAttrs: { lang: locale.value },
-  link: [{ rel: 'canonical', href: `${siteUrl}${localePath('/')}` }],
-  script: [{
-    type: 'application/ld+json',
-    children: JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'Organization',
-      '@id': `${siteUrl}/#organization`,
-      name: 'L’atelier BREDDY Inc.',
-      url: siteUrl,
-      logo: { '@type': 'ImageObject', url: logoUrl },
-      description: t('seo.home.description'),
-      telephone: '514-609-9234',
-      email: 'breddy.atelier24@gmail.com',
-      address: {
-        '@type': 'PostalAddress',
-        addressLocality: 'Granby',
-        addressRegion: 'QC',
-        addressCountry: 'CA'
-      }
-    })
-  }]
-}))
 
 const services = [
   { key: 'conception3d', href: '/conception-3d' },

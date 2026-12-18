@@ -1,23 +1,15 @@
 <script setup lang="ts">
-const { t, locale } = useI18n()
-const config = useRuntimeConfig()
-const siteUrl = String(config.public.siteUrl)
+const { t } = useI18n()
 const localePath = useLocalePath()
 
-useSeoMeta({
-  title: () => t('seo.wood.title'),
-  description: () => t('seo.wood.description'),
-  ogTitle: () => t('seo.wood.title'),
-  ogDescription: () => t('seo.wood.description'),
-  ogType: 'website',
-  ogImage: `${siteUrl}/images/bois-epoxy/hero/portada.PNG`,
-  twitterCard: 'summary_large_image'
+usePageSeo({
+  titleKey: 'seo.wood.title',
+  descriptionKey: 'seo.wood.description',
+  path: '/bois-epoxy',
+  imageAltKey: 'wood.hero.imageAlt',
+  pageType: 'Service',
+  serviceName: 'Bois & Époxy, Gravure CNC & Restauration'
 })
-
-useHead(() => ({
-  htmlAttrs: { lang: locale.value },
-  link: [{ rel: 'canonical', href: `${siteUrl}${localePath('/bois-epoxy')}` }]
-}))
 </script>
 
 <template>
@@ -26,7 +18,7 @@ useHead(() => ({
       :eyebrow="t('wood.hero.eyebrow')"
       :title="t('wood.hero.title')"
       :description="t('wood.hero.description')"
-      image="/images/bois-epoxy/hero/portada.PNG"
+      image="/images/bois-epoxy/hero/portada.png"
       :image-alt="t('wood.hero.imageAlt')"
     />
 
