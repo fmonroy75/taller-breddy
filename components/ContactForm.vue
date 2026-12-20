@@ -56,9 +56,9 @@ async function submitForm() {
 </script>
 
 <template>
-  <form class="grid gap-7" @submit.prevent="submitForm">
+  <form class="grid gap-5 sm:gap-7" @submit.prevent="submitForm">
 
-    <div class="grid gap-7 md:grid-cols-2">
+    <div class="grid gap-5 sm:gap-7 md:grid-cols-2">
 
       <label class="field-label">
         <span>{{ t('contact.form.name') }}</span>
@@ -137,7 +137,7 @@ async function submitForm() {
       </p>
 
       <button
-        class="inline-flex w-fit items-center bg-breddy-ink px-7 py-4 text-[10px] font-semibold uppercase tracking-[.18em] text-white transition hover:bg-breddy-bronze disabled:cursor-not-allowed disabled:opacity-50"
+        class="inline-flex w-full items-center justify-center bg-breddy-ink px-7 py-4 text-[10px] font-semibold uppercase tracking-[.18em] text-white transition hover:bg-breddy-bronze disabled:cursor-not-allowed disabled:opacity-50 sm:w-fit"
         type="submit"
         :disabled="sending"
       >

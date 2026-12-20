@@ -31,7 +31,7 @@
   },
   "common": {
     "discover": "Découvrir",
-    "request": "Parler de ma projet"
+    "request": "Parler de mon projet"
   },
   "home": {
     "hero": {
@@ -75,8 +75,8 @@
       "tableTitle": "Table sur mesure",
       "tableText": "Bois & époxy",
       "chessAlt": "Jeu d’échecs en bois et résine époxy",
-      "chessTitle": "Jeu d’échecs",
-      "chessText": "Pièce personnalisée",
+      "chessTitle": "Jeux d’échec en bois et époxy",
+      "chessText": "Jeux d’échec en bois et époxy",
       "detailAlt": "Détail de bois et résine époxy",
       "detailTitle": "Matière & profondeur",
       "detailText": "Détail de finition",
@@ -135,7 +135,7 @@
       "tableText": "Des pièces conçues selon les dimensions, le bois, les couleurs et le style recherchés.",
 
       "chessAlt": "Jeu d’échecs artisanal en bois et résine époxy",
-      "chessTitle": "Jeux et objets personnalisés",
+      "chessTitle": "Jeux d’échec en bois et époxy",
       "chessText": "Le bois et l’époxy permettent de créer des pièces uniques, pensées pour leur caractère autant que pour leur utilisation.",
 
       "chessDetailAlt": "Détail d’un jeu d’échecs en bois et résine époxy",

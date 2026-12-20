@@ -1,5 +1,5 @@
 <template>
-  <div class="min-h-screen bg-breddy-cream text-breddy-ink">
+  <div class="min-h-screen overflow-x-clip bg-breddy-ivory text-breddy-charcoal">
     <AppNavbar />
     <main>
       <slot />

@@ -99,17 +99,17 @@ usePageSeo({
               {
                 src: '/images/bois-epoxy/galerie/IMG_5025.png',
                 alt: t('wood.gallery.tableAlt'),
-                title: 'Table Rivière Noyer & Époxy Bleu Profond',
+                title: 'Restauration',
                 category: 'Tables & Mobilier',
                 categoryLabel: 'Mobilier Sur Mesure',
-                text: 'Noyer Massif & Résine Cristalline',
+                text: 'Restauration de table en bois et époxy',
                 badge: 'Édition Prestige',
                 span: 'large'
               },
               {
                 src: '/images/bois-epoxy/galerie/IMG_0866.JPEG',
                 alt: t('wood.gallery.tableAlt'),
-                title: t('wood.gallery.tableTitle'),
+                title: 'Table de cuisine',
                 category: 'Tables & Mobilier',
                 categoryLabel: 'Tables',
                 text: t('wood.gallery.tableText'),
@@ -127,7 +127,7 @@ usePageSeo({
               {
                 src: '/images/soudure-metal/galerie/IMG_3131.JPEG',
                 alt: t('wood.gallery.tableAlt'),
-                title: 'Bar',
+                title: 'Deux étagères en époxy avec supports en métal et éclairage DEL',
                 category: 'Tables & Mobilier',
                 categoryLabel: 'Mobilier',
                 text: '',
@@ -136,7 +136,7 @@ usePageSeo({
               {
                 src: '/images/bois-epoxy/galerie/IMG_3619.JPEG',
                 alt: t('wood.gallery.chessAlt'),
-                title: 'Jeu d’Échecs Prestige Bois & Résine Metallic',
+                title: t('wood.gallery.chessTitle'),
                 category: 'Jeux & Échecs',
                 categoryLabel: 'Jeux d’Artisanat',
                 text: 'Plateau & Pièces Sculptées Sur Mesure',
@@ -318,13 +318,13 @@ usePageSeo({
       </div>
     </section>
 
-    <section class="bg-breddy-surface py-24 md:py-32">
-      <div class="breddy-container grid gap-14 md:grid-cols-2 md:gap-24">
+    <section class="bg-breddy-surface py-14 sm:py-20 md:py-28 lg:py-32">
+      <div class="breddy-container grid gap-8 sm:gap-12 md:grid-cols-2 md:gap-24">
         <div>
           <p class="eyebrow text-breddy-bronze">{{ t('wood.material.eyebrow') }}</p>
-          <h2 class="mt-6 text-4xl font-semibold leading-[1.03] tracking-[-.035em] md:text-6xl">{{ t('wood.material.title') }}</h2>
+          <h2 class="mt-4 text-3xl font-semibold leading-[1.05] tracking-[-.035em] sm:mt-6 sm:text-4xl md:text-5xl lg:text-6xl">{{ t('wood.material.title') }}</h2>
         </div>
-        <div class="space-y-8 text-sm leading-7 text-breddy-dark/75 md:text-base">
+        <div class="space-y-5 text-sm leading-7 text-breddy-dark/75 sm:space-y-8 md:text-base">
           <p>{{ t('wood.material.p1') }}</p>
           <p>{{ t('wood.material.p2') }}</p>
           <p>{{ t('wood.material.p3') }}</p>
@@ -332,23 +332,23 @@ usePageSeo({
         </div>
       </div>
 
-      <div class="breddy-container mt-20 border-t border-breddy-stone/45 pt-20">
-        <div class="grid gap-10 md:grid-cols-2 md:gap-24">
+      <div class="breddy-container mt-14 border-t border-breddy-stone/45 pt-14 sm:mt-20 sm:pt-20">
+        <div class="grid gap-6 sm:gap-10 md:grid-cols-2 md:gap-24">
           <div>
             <p class="eyebrow text-breddy-bronze">{{ t('wood.material.restoration.eyebrow') }}</p>
-            <h3 class="mt-5 text-3xl font-semibold leading-[1.05] tracking-[-.03em] md:text-5xl">
+            <h3 class="mt-4 text-2xl font-semibold leading-[1.06] tracking-[-.03em] sm:mt-5 sm:text-3xl md:text-5xl">
               {{ t('wood.material.restoration.title') }}
             </h3>
           </div>
-          <div class="space-y-6 text-sm leading-7 text-breddy-dark/75 md:text-base">
+          <div class="space-y-4 text-sm leading-7 text-breddy-dark/75 sm:space-y-6 md:text-base">
             <p class="font-medium text-breddy-dark">{{ t('wood.material.restoration.p1') }}</p>
             <p>{{ t('wood.material.restoration.p2') }}</p>
           </div>
         </div>
 
-        <div class="mt-14 grid items-center gap-6 md:grid-cols-[1fr_1fr_auto_1fr]">
+        <div class="mt-10 grid items-center gap-4 sm:mt-14 sm:gap-6 md:grid-cols-[1fr_1fr_auto_1fr]">
           <figure class="group overflow-hidden border border-breddy-stone/50 bg-white">
-            <div class="relative aspect-[3/4] overflow-hidden">
+            <div class="relative aspect-[4/5] overflow-hidden md:aspect-[3/4]">
               <img
                 :src="useAssetPath('/images/bois-epoxy/galerie/IMG.5020.png')"
                 :alt="t('wood.material.restoration.img1Alt')"
@@ -365,7 +365,7 @@ usePageSeo({
           </figure>
 
           <figure class="group overflow-hidden border border-breddy-stone/50 bg-white">
-            <div class="relative aspect-[3/4] overflow-hidden">
+            <div class="relative aspect-[4/5] overflow-hidden md:aspect-[3/4]">
               <img
                 :src="useAssetPath('/images/bois-epoxy/galerie/IMG.5022.png')"
                 :alt="t('wood.material.restoration.img2Alt')"
@@ -381,14 +381,14 @@ usePageSeo({
             </figcaption>
           </figure>
 
-          <div class="flex items-center justify-center py-2">
+          <div class="flex items-center justify-center py-1 md:py-2">
             <span class="inline-flex h-11 w-11 items-center justify-center rounded-full border border-breddy-bronze/60 bg-breddy-ivory text-xs font-semibold tracking-[.18em] text-breddy-bronze">
               {{ t('wood.material.restoration.vsLabel') }}
             </span>
           </div>
 
           <figure class="group overflow-hidden border border-breddy-bronze/60 bg-white shadow-sm">
-            <div class="relative aspect-[3/4] overflow-hidden">
+            <div class="relative aspect-[4/5] overflow-hidden md:aspect-[3/4]">
               <img
                 :src="useAssetPath('/images/bois-epoxy/galerie/IMG_5025.png')"
                 :alt="t('wood.material.restoration.img3Alt')"
@@ -407,13 +407,13 @@ usePageSeo({
       </div>
     </section>
 
-    <section class="bg-breddy-dark py-24 text-breddy-ivory md:py-32">
-      <div class="breddy-container flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
+    <section class="bg-breddy-dark py-14 text-breddy-ivory sm:py-20 md:py-28 lg:py-32">
+      <div class="breddy-container flex flex-col gap-6 sm:gap-8 md:flex-row md:items-end md:justify-between">
         <div>
           <p class="eyebrow text-breddy-bronze">{{ t('wood.cta.eyebrow') }}</p>
-          <h2 class="mt-6 max-w-3xl text-4xl font-semibold leading-[1.02] tracking-[-.035em] md:text-6xl">{{ t('wood.cta.title') }}</h2>
+          <h2 class="mt-4 max-w-3xl text-3xl font-semibold leading-[1.04] tracking-[-.035em] sm:mt-6 sm:text-4xl md:text-5xl lg:text-6xl">{{ t('wood.cta.title') }}</h2>
         </div>
-        <NuxtLink :to="localePath('/contact')" class="inline-flex w-fit border border-breddy-bronze px-7 py-4 text-[10px] font-semibold uppercase tracking-[.18em] transition hover:bg-breddy-bronze">{{ t('common.request') }} →</NuxtLink>
+        <NuxtLink :to="localePath('/contact')" class="inline-flex w-full justify-center border border-breddy-bronze px-7 py-4 text-[10px] font-semibold uppercase tracking-[.18em] transition hover:bg-breddy-bronze sm:w-fit">{{ t('common.request') }} →</NuxtLink>
       </div>
     </section>
   </div>

@@ -132,12 +132,12 @@ onUnmounted(() => {
 <template>
   <div class="gallery-wrapper">
     <!-- Category Filter Tabs -->
-    <div v-if="props.showFilters && categories.length" class="mb-10 flex flex-wrap items-center justify-center gap-2 md:gap-3">
+    <div v-if="props.showFilters && categories.length" class="mb-8 flex flex-wrap items-center justify-center gap-2 md:mb-10 md:gap-3">
       <button
         v-for="cat in categories"
         :key="cat.id"
         @click="selectedCategory = cat.id"
-        class="group relative rounded-full px-4 py-1.5 text-xs font-semibold uppercase tracking-wide transition-all duration-300 ease-in-out transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-breddy-bronze"
+        class="group relative min-h-9 rounded-full px-3.5 py-2 text-[11px] font-semibold uppercase tracking-wide transition-all duration-300 ease-in-out sm:px-4 sm:py-1.5 sm:text-xs md:hover:scale-105 focus:outline-none focus:ring-2 focus:ring-breddy-bronze"
         :class="[
           selectedCategory === cat.id
             ? 'bg-breddy-bronze text-white shadow-md'
@@ -145,12 +145,12 @@ onUnmounted(() => {
         ]"
       >
         <span>{{ cat.label }}</span>
-        <span class="ml-2 text-[10px] opacity-60">({{ getCategoryCount(cat.id) }})</span>
+        <span class="ml-1.5 text-[10px] opacity-60 sm:ml-2">({{ getCategoryCount(cat.id) }})</span>
       </button>
     </div>
 
     <!-- Gallery Grid -->
-    <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+    <div class="grid gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3">
       <article
         v-for="(item, index) in filteredItems"
         :key="item.src + index"
@@ -178,18 +178,18 @@ onUnmounted(() => {
           <div class="absolute inset-0 bg-breddy-bronze/10 opacity-0 transition-opacity duration-500 group-hover:opacity-100 mix-blend-overlay" />
 
           <!-- Top Badge -->
-          <div class="absolute top-4 left-4 z-10 flex items-center gap-2">
-            <span v-if="item.badge" class="rounded-full border border-white/20 bg-black/60 px-3 py-1 text-[9px] font-semibold uppercase tracking-[0.2em] text-white/90 backdrop-blur-md">
+          <div class="absolute left-3 top-3 z-10 flex items-center gap-2 sm:left-4 sm:top-4">
+            <span v-if="item.badge" class="rounded-full border border-white/20 bg-black/60 px-2.5 py-1 text-[9px] font-semibold uppercase tracking-[0.18em] text-white/90 backdrop-blur-md sm:px-3 sm:tracking-[0.2em]">
               {{ item.badge }}
             </span>
-            <span v-else-if="item.categoryLabel" class="rounded-full border border-breddy-bronze/40 bg-black/60 px-3 py-1 text-[9px] font-semibold uppercase tracking-[0.2em] text-breddy-bronze backdrop-blur-md">
+            <span v-else-if="item.categoryLabel" class="rounded-full border border-breddy-bronze/40 bg-black/60 px-2.5 py-1 text-[9px] font-semibold uppercase tracking-[0.18em] text-breddy-bronze backdrop-blur-md sm:px-3 sm:tracking-[0.2em]">
               {{ item.categoryLabel }}
             </span>
           </div>
 
           <!-- Quick Zoom Button on Hover -->
-          <div class="absolute top-4 right-4 z-10 opacity-0 transition-all duration-300 group-hover:opacity-100">
-            <span class="flex h-9 w-9 items-center justify-center rounded-full border border-white/30 bg-black/60 text-white backdrop-blur-md shadow-lg transition hover:scale-110 hover:border-breddy-bronze">
+          <div class="absolute right-3 top-3 z-10 opacity-85 transition-all duration-300 sm:right-4 sm:top-4 md:opacity-0 md:group-hover:opacity-100">
+            <span class="flex h-8 w-8 items-center justify-center rounded-full border border-white/30 bg-black/60 text-white backdrop-blur-md shadow-lg transition hover:scale-110 hover:border-breddy-bronze sm:h-9 sm:w-9">
               <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7" />
               </svg>
@@ -197,11 +197,11 @@ onUnmounted(() => {
           </div>
 
           <!-- Text Details Overlay -->
-          <div class="absolute inset-x-0 bottom-0 z-10 p-6 md:p-7">
-            <p v-if="item.text" class="text-[10px] font-medium uppercase tracking-[0.22em] text-breddy-bronze">
+          <div class="absolute inset-x-0 bottom-0 z-10 p-4 sm:p-6 md:p-7">
+            <p v-if="item.text" class="text-[9px] font-medium uppercase tracking-[0.2em] text-breddy-bronze sm:text-[10px] sm:tracking-[0.22em]">
               {{ item.text }}
             </p>
-            <h3 class="mt-1.5 text-xl font-semibold tracking-[-0.02em] text-white md:text-2xl font-display">
+            <h3 class="mt-1 text-lg font-semibold tracking-[-0.02em] text-white sm:mt-1.5 sm:text-xl md:text-2xl font-display">
               {{ item.title }}
             </h3>
           </div>
@@ -230,9 +230,9 @@ onUnmounted(() => {
           @click.self="closeLightbox"
         >
           <!-- Top Header Bar -->
-          <div class="flex items-center justify-between border-b border-white/10 pb-4">
-            <div class="flex items-center gap-4">
-              <span class="text-[10px] font-semibold uppercase tracking-[0.25em] text-breddy-bronze">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-white/10 pb-3 sm:pb-4">
+            <div class="flex items-center gap-2.5 sm:gap-4">
+              <span class="text-[9px] font-semibold uppercase tracking-[0.2em] text-breddy-bronze sm:text-[10px] sm:tracking-[0.25em]">
                 L’atelier BREDDY · Portafolio
               </span>
               <span class="rounded-full border border-white/20 bg-white/5 px-2.5 py-0.5 text-[10px] text-white/60">
@@ -247,43 +247,43 @@ onUnmounted(() => {
           </div>
 
           <!-- Main Image Display Area -->
-          <div class="relative flex flex-1 items-center justify-center py-4 my-auto overflow-hidden">
+          <div class="relative my-auto flex flex-1 items-center justify-center overflow-hidden py-3 sm:py-4">
             <!-- Prev Button -->
-            <button @click.stop="prevImage" class="absolute left-2 md:left-6 z-20 flex h-12 w-12 items-center justify-center rounded-full border border-white/20 bg-black/60 text-white backdrop-blur-md transition hover:scale-110 hover:border-breddy-bronze hover:bg-breddy-bronze" aria-label="Image précédente">
-              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <button @click.stop="prevImage" class="absolute left-1.5 z-20 flex h-10 w-10 items-center justify-center rounded-full border border-white/20 bg-black/60 text-white backdrop-blur-md transition hover:scale-110 hover:border-breddy-bronze hover:bg-breddy-bronze sm:left-3 md:left-6 md:h-12 md:w-12" aria-label="Image précédente">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 md:h-6 md:w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
               </svg>
             </button>
 
             <!-- Active Image -->
-            <div class="max-h-[75vh] max-w-[90vw] overflow-hidden rounded-sm shadow-2xl border border-white/10 bg-black">
+            <div class="max-h-[62vh] max-w-[92vw] overflow-hidden rounded-sm border border-white/10 bg-black shadow-2xl sm:max-h-[75vh] sm:max-w-[90vw]">
               <img
                 :src="useAssetPath(activeItem.src)"
                 :alt="activeItem.alt"
-                class="max-h-[75vh] w-auto max-w-[90vw] object-contain transition-all duration-300"
+                class="max-h-[62vh] w-auto max-w-[92vw] object-contain transition-all duration-300 sm:max-h-[75vh] sm:max-w-[90vw]"
               />
             </div>
 
             <!-- Next Button -->
-            <button @click.stop="nextImage" class="absolute right-2 md:right-6 z-20 flex h-12 w-12 items-center justify-center rounded-full border border-white/20 bg-black/60 text-white backdrop-blur-md transition hover:scale-110 hover:border-breddy-bronze hover:bg-breddy-bronze" aria-label="Image suivante">
-              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <button @click.stop="nextImage" class="absolute right-1.5 z-20 flex h-10 w-10 items-center justify-center rounded-full border border-white/20 bg-black/60 text-white backdrop-blur-md transition hover:scale-110 hover:border-breddy-bronze hover:bg-breddy-bronze sm:right-3 md:right-6 md:h-12 md:w-12" aria-label="Image suivante">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 md:h-6 md:w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
               </svg>
             </button>
           </div>
 
           <!-- Bottom Footer Info & CTA -->
-          <div class="mx-auto w-full max-w-4xl border-t border-white/10 pt-4 text-center md:flex md:items-center md:justify-between md:text-left">
+          <div class="mx-auto w-full max-w-4xl border-t border-white/10 pt-3 text-center sm:pt-4 md:flex md:items-center md:justify-between md:text-left">
             <div>
               <p class="text-[10px] font-semibold uppercase tracking-[0.2em] text-breddy-bronze">
                 {{ activeItem.text || 'Création Bois & Époxy Sur Mesure' }}
               </p>
-              <h4 class="mt-1 text-2xl font-semibold text-white">
+              <h4 class="mt-1 text-lg font-semibold text-white sm:text-2xl">
                 {{ activeItem.title }}
               </h4>
             </div>
-            <div class="mt-4 md:mt-0">
-              <NuxtLink :to="localePath('/contact')" @click="closeLightbox" class="inline-flex items-center gap-2 rounded-none border border-breddy-bronze bg-breddy-bronze/20 px-6 py-3 text-xs font-semibold uppercase tracking-[0.18em] text-white transition hover:bg-breddy-bronze">
+            <div class="mt-3 sm:mt-4 md:mt-0">
+              <NuxtLink :to="localePath('/contact')" @click="closeLightbox" class="inline-flex w-full items-center justify-center gap-2 rounded-none border border-breddy-bronze bg-breddy-bronze/20 px-6 py-3 text-xs font-semibold uppercase tracking-[0.18em] text-white transition hover:bg-breddy-bronze sm:w-auto">
                 <span>Demander une pièce similaire</span>
                 <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />

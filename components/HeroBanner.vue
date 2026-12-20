@@ -53,18 +53,19 @@ const resolvedImage = computed(() => useAssetPath(props.image))
 </template>
 
 <style scoped>
+/* Mobile-first base styles */
 .hero-banner {
   position: relative;
   width: 100%;
-  min-height: 520px;
+  min-height: 440px;
   overflow: hidden;
   background: #080d12;
   display: flex;
-  align-items: center;
+  align-items: flex-end;
 }
 
 .hero-banner--compact {
-  min-height: 430px;
+  min-height: 380px;
 }
 
 .hero-image {
@@ -80,21 +81,20 @@ const resolvedImage = computed(() => useAssetPath(props.image))
   position: absolute;
   inset: 0;
   background: linear-gradient(
-    90deg,
-    rgba(3, 7, 12, 0.98) 0%,
-    rgba(3, 7, 12, 0.90) 25%,
-    rgba(3, 7, 12, 0.55) 43%,
-    rgba(3, 7, 12, 0.05) 75%
+    180deg,
+    rgba(3, 7, 12, 0.55) 0%,
+    rgba(3, 7, 12, 0.84) 55%,
+    rgba(3, 7, 12, 0.96) 100%
   );
 }
 
 .hero-frame {
   position: absolute;
-  top: -20%;
-  left: -8%;
-  width: 57%;
-  height: 140%;
-  border: 1px solid rgba(184, 132, 83, 0.35);
+  top: -15%;
+  left: -12%;
+  width: 96%;
+  height: 130%;
+  border: 1px solid rgba(184, 132, 83, 0.3);
   clip-path: polygon(
     0 0,
     85% 0,
@@ -113,9 +113,9 @@ const resolvedImage = computed(() => useAssetPath(props.image))
 .hero-content {
   position: relative;
   z-index: 2;
-  width: 45%;
+  width: 100%;
   max-width: 560px;
-  padding: 136px 5% 64px;
+  padding: 112px 20px 44px;
   color: white;
 }
 
@@ -124,20 +124,20 @@ const resolvedImage = computed(() => useAssetPath(props.image))
   color: #c18b55;
   font-size: 10px;
   letter-spacing: 2px;
-  margin-bottom: 24px;
+  margin-bottom: 16px;
 }
 
 .hero-content h1 {
-  font-size: clamp(32px, 4vw, 58px);
-  line-height: 0.98;
+  font-size: clamp(2rem, 8vw, 3.625rem);
+  line-height: 1;
   font-weight: 750;
-  margin: 0 0 22px;
+  margin: 0 0 18px;
 }
 
 .hero-content p {
   max-width: 390px;
-  font-size: 13px;
-  line-height: 1.8;
+  font-size: 14px;
+  line-height: 1.75;
   color: #d0d0d0;
 }
 
@@ -145,33 +145,59 @@ const resolvedImage = computed(() => useAssetPath(props.image))
   width: 65px;
   height: 2px;
   background: #a97948;
-  margin-top: 28px;
+  margin-top: 22px;
 }
 
-@media (max-width: 768px) {
+/* Tablet and desktop enhancement */
+@media (min-width: 768px) {
   .hero-banner {
+    min-height: 520px;
+    align-items: center;
+  }
+
+  .hero-banner--compact {
     min-height: 430px;
   }
 
   .hero-overlay {
     background: linear-gradient(
       90deg,
-      rgba(3, 7, 12, 0.95),
-      rgba(3, 7, 12, 0.72)
+      rgba(3, 7, 12, 0.98) 0%,
+      rgba(3, 7, 12, 0.90) 25%,
+      rgba(3, 7, 12, 0.55) 43%,
+      rgba(3, 7, 12, 0.05) 75%
     );
   }
 
   .hero-frame {
-    width: 95%;
+    top: -20%;
+    left: -8%;
+    width: 57%;
+    height: 140%;
+    border-color: rgba(184, 132, 83, 0.35);
   }
 
   .hero-content {
-    width: 85%;
-    padding: 120px 7% 48px;
+    width: 45%;
+    padding: 136px 5% 64px;
+  }
+
+  .eyebrow {
+    margin-bottom: 24px;
   }
 
   .hero-content h1 {
-    font-size: 36px;
+    line-height: 0.98;
+    margin-bottom: 22px;
+  }
+
+  .hero-content p {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .hero-line {
+    margin-top: 28px;
   }
 }
 </style>
