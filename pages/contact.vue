@@ -28,10 +28,12 @@ usePageSeo({
           <div class="mt-8 border-t border-breddy-stone/40 pt-6 text-sm leading-7 text-breddy-dark/65 sm:mt-10">
             <p>{{ t('contact.info.socialTitle') }}</p>
             <div class="mt-4 flex flex-wrap gap-6 text-[10px] font-semibold uppercase tracking-[.18em] text-breddy-bronze">
-              <span>Instagram</span>
-              <span>Facebook</span>
+              <a href="https://www.instagram.com/atelier_breddy/" target="_blank" rel="noopener noreferrer" class="py-1 transition "><span>Instagram</span></a>
+              <a href="https://www.facebook.com/61557737175562/"  target="_blank" rel="noopener noreferrer" class="py-1 transition "><span>Facebook</span></a>
+              
+              
             </div>
-            <p class="mt-3 text-xs text-breddy-dark/45">{{ t('contact.info.socialPending') }}</p>
+           <!-- <p class="mt-3 text-xs text-breddy-dark/45">{{ t('contact.info.socialPending') }}</p>-->
           </div>
         </div>
 

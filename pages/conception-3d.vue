@@ -47,6 +47,30 @@ usePageSeo({
             }"
             :items="[
               /* Conception */
+                            {
+                src: '/images/conception-3d/galerie/Octane Image complète.jpg',
+                alt: t('threed.gallery.gearAlt'),
+                title: t('threed.gallery.gearTitle'),
+                category: 'conception',
+                categoryLabel: t('threed.gallery.filters.realisations'),
+                text: t('threed.gallery.realisationTag')
+              },
+              {
+                src: '/images/conception-3d/galerie/Plateau de shooter esquisse.jpg',
+                alt: t('threed.gallery.shooterAlt'),
+                title: t('threed.gallery.shooterTitle'),
+                category: 'conception',
+                categoryLabel: t('threed.gallery.filters.conception'),
+                text: t('threed.gallery.conceptionTag')
+              },
+              {
+                src: '/images/conception-3d/galerie/Couvert camping image complète.jpg',
+                alt: t('threed.gallery.passeAlt'),
+                title: t('threed.gallery.passeTitle'),
+                category: 'conception',
+                categoryLabel: t('threed.gallery.filters.realisations'),
+                text: t('threed.gallery.realisationTag')
+              },              
               {
                 src: '/images/conception-3d/galerie/Adresse 3D esquisse.jpg',
                 alt: t('threed.gallery.adresseAlt'),
@@ -55,7 +79,7 @@ usePageSeo({
                 categoryLabel: t('threed.gallery.filters.conception'),
                 text: t('threed.gallery.conceptionTag')
               },
-              {
+             /* {
                 src: '/images/conception-3d/galerie/Couvert camping esquisse.jpg',
                 alt: t('threed.gallery.campingAlt'),
                 title: t('threed.gallery.campingTitle'),
@@ -71,31 +95,10 @@ usePageSeo({
                 categoryLabel: t('threed.gallery.filters.conception'),
                 text: t('threed.gallery.conceptionTag')
               },
-              {
-                src: '/images/conception-3d/galerie/Plateau de shooter esquisse.jpg',
-                alt: t('threed.gallery.shooterAlt'),
-                title: t('threed.gallery.shooterTitle'),
-                category: 'conception',
-                categoryLabel: t('threed.gallery.filters.conception'),
-                text: t('threed.gallery.conceptionTag')
-              },
+
               
-              {
-                src: '/images/conception-3d/galerie/Couvert camping image complète.jpg',
-                alt: t('threed.gallery.campingAlt'),
-                title: t('threed.gallery.campingTitle'),
-                category: 'conception',
-                categoryLabel: t('threed.gallery.filters.realisations'),
-                text: t('threed.gallery.realisationTag')
-              },
-              {
-                src: '/images/conception-3d/galerie/Octane Image complète.jpg',
-                alt: t('threed.gallery.octaneAlt'),
-                title: t('threed.gallery.octaneTitle'),
-                category: 'conception',
-                categoryLabel: t('threed.gallery.filters.realisations'),
-                text: t('threed.gallery.realisationTag')
-              },
+
+
               {
                 src: '/images/conception-3d/galerie/Plateau shooter image complète.jpg',
                 alt: t('threed.gallery.shooterAlt'),
@@ -111,7 +114,7 @@ usePageSeo({
                 category: 'conception',
                 categoryLabel: t('threed.gallery.filters.realisations'),
                 text: t('threed.gallery.realisationTag')
-              },
+              },*/
               {
                 src: '/images/conception-3d/galerie/Scie à ruban esquisse.jpg',
                 alt: t('threed.gallery.scieAlt'),
@@ -121,7 +124,7 @@ usePageSeo({
                 text: t('threed.gallery.conceptionTag')
               },
               /* Réalisations */
-              {
+              /*{
                 src: '/images/conception-3d/galerie/Adresse 3D image complète.jpg',
                 alt: t('threed.gallery.adresseAlt'),
                 title: t('threed.gallery.adresseTitle'),
@@ -137,7 +140,7 @@ usePageSeo({
                 category: 'realisations',
                 categoryLabel: t('threed.gallery.filters.realisations'),
                 text: t('threed.gallery.realisationTag')
-              },
+              },*/
               {
                 src: '/images/conception-3d/galerie/IMG_3668.jpeg',
                 alt: t('threed.gallery.customAlt'),

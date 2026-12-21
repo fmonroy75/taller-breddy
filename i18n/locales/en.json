@@ -43,7 +43,7 @@
     "history": {
       "eyebrow": "Our story",
       "title": "A passion that became a workshop.",
-      "p1": "Created in April 2024 by Eric Lapierre, initially as a hobby, L’atelier BREDDY Inc. grew around a passion for creating and making.",
+      "p1": "Created on the initiative of Eric Lapierre, initially as a hobby, L’atelier BREDDY Inc. grew around a passion for creation and making things.",
       "p2": "In July 2025, the activity officially became a business. Today, Eric Lapierre and Annie Paré, co-owners, continue to develop the workshop in Granby with a focus on custom work and versatility.",
       "p3": "3D design and printing, welding and metalwork, woodworking and epoxy can be brought together within the same project to keep a coherent view of the need through to the final realization."
     },
@@ -127,7 +127,7 @@
     "gallery": {
       "eyebrow": "Creations Gallery",
       "title": "Exceptional custom-made realizations.",
-      "text": "Explore our river tables, chess sets, gourmet cutting boards, and handcrafted jewelry combining noble wood and epoxy resin.",
+      "text": "Explore our tables, chess sets, gourmet cutting boards, and handcrafted jewelry combining noble wood and epoxy resin.",
       "tableAlt": "Wood and epoxy resin table",
       "tableTitle": "Custom tables",
       "tableText": "Pieces designed around the desired dimensions, wood, colours and style.",
@@ -148,13 +148,27 @@
       "cuttingBoardTitle": "Cutting boards",
       "cuttingBoardText": "Pieces designed to showcase the natural beauty of wood while meeting everyday needs.",
 
+
+      "cutting2BoardAlt": "Cutting board with custom text",
+      "cutting2BoardTitle": "Cutting board with custom text",
+      "cutting2BoardText": "Cutting board with custom text", 
+
+      "cuttingCNCBoardAlt": "Wood and epoxy cutting board with CNC engraving",
+      "cuttingCNCBoardTitle": "Wood and epoxy cutting board with CNC engraving",
+      "cuttingCNCBoardText": "Wood and epoxy cutting board with CNC engraving",
+
       "charcuterieBoardAlt": "Charcuterie board",
       "charcuterieBoardTitle": "Charcuterie boards",
       "charcuterieBoardText": "Charcuterie boards.",
 
-      "jewelryAlt": "Handcrafted wood and resin jewelry",
-      "jewelryTitle": "Jewelry",
-      "jewelryText": "Small personalized creations.",
+
+      "jewelryAlt": "Epoxy earrings",
+      "jewelryTitle": "Epoxy earrings",
+      "jewelryText": "Small custom creations.",
+
+      "clesAlt": "Epoxy keychain",
+      "clesTitle": "Epoxy keychain",
+      "clesText": "Epoxy keychain",
 
       "ouvres-bouteillesAlt": "personalized bottle openers",
       "ouvres-bouteillesTitle": "bottle openers",
@@ -244,7 +258,7 @@
     },
     "gallery": {
       "eyebrow": "Gallery",
-      "title": "From idea to object.",
+      "title": "From idea to object:",
       "text": "Explore our 3D modelling sketches alongside the finished parts fabricated in our workshop.",
       "placeholderAlt": "Reserved space for a 3D design or printing photo",
       "filters": {
@@ -254,20 +268,26 @@
       },
       "conceptionTag": "Design · 3D Sketch",
       "realisationTag": "Realization · Finished Part",
-      "adresseTitle": "Custom 3D House Address",
+      "adresseTitle": "3D Sketch Address",
       "adresseAlt": "Custom 3D-designed house address numbers",
       "campingTitle": "Camping Cutlery",
       "campingAlt": "Custom 3D-designed and printed camping cutlery",
       "octaneTitle": "Octane Part",
       "octaneAlt": "Octane 3D model and printed component",
-      "shooterTitle": "Shooter Tray",
+      "shooterTitle": "Sketch of a shot tray",
       "shooterAlt": "Custom 3D-designed shooter serving tray",
-      "scieTitle": "Bandsaw Replacement Part",
+      "scieTitle": "Band saw sketch",
       "scieAlt": "Custom 3D technical replacement part for a bandsaw",
       "porteClesTitle": "Resin Keychain",
       "porteClesAlt": "Custom resin and 3D-printed keychain",
       "customTitle": "Custom 3D Printed Part",
-      "customAlt": "Functional 3D-printed part produced in our workshop"
+      "customAlt": "Functional 3D-printed part produced in our workshop",
+
+      "passeTitle": "Anti-intrusion pipe pass-through – Trailer",
+      "passeAlt": "Anti-intrusion pipe pass-through – Trailer",
+
+      "gearTitle":"Fan motor gear",
+      "gearAlt":"Fan motor gear"
     },
     "printing": {
       "eyebrow": "The 3D printing beyond prototyping",

@@ -99,7 +99,7 @@ usePageSeo({
               {
                 src: '/images/bois-epoxy/galerie/IMG_5025.png',
                 alt: t('wood.gallery.tableAlt'),
-                title: 'Restauration',
+                title: 'Restauration de table en bois et époxy',
                 category: 'Tables & Mobilier',
                 categoryLabel: 'Mobilier Sur Mesure',
                 text: 'Restauration de table en bois et époxy',
@@ -116,9 +116,9 @@ usePageSeo({
                 badge: 'Sur Mesure'
               },
               {
-                src: '/images/bois-epoxy/galerie/IMG_2221.JPEG',
+                src: '/images/bois-epoxy/galerie/IMG_1222.JPEG',
                 alt: t('wood.gallery.tableAlt'),
-                title: 'Table Basse & Résine Époxy Translucide',
+                title: 'Table de salon',
                 category: 'Tables & Mobilier',
                 categoryLabel: 'Mobilier',
                 text: 'Veinures Organiques & Incrustations',
@@ -127,7 +127,7 @@ usePageSeo({
               {
                 src: '/images/soudure-metal/galerie/IMG_3131.JPEG',
                 alt: t('wood.gallery.tableAlt'),
-                title: 'Deux étagères en époxy avec supports en métal et éclairage DEL',
+                title: 'Étagères en époxy avec supports en métal et éclairage DEL',
                 category: 'Tables & Mobilier',
                 categoryLabel: 'Mobilier',
                 text: '',
@@ -135,11 +135,11 @@ usePageSeo({
               },
               {
                 src: '/images/bois-epoxy/galerie/IMG_3619.JPEG',
-                alt: t('wood.gallery.chessAlt'),
-                title: t('wood.gallery.chessTitle'),
+                alt: t('wood.gallery.chessDetailAlt'),
+                title: t('wood.gallery.chessDetailTitle'),
                 category: 'Jeux & Échecs',
                 categoryLabel: 'Jeux d’Artisanat',
-                text: 'Plateau & Pièces Sculptées Sur Mesure',
+                text: t('wood.gallery.chessDetailText'),
                 badge: 'Création Signature',
                 span: 'large'
               },
@@ -162,113 +162,23 @@ usePageSeo({
                 badge: 'Savoir-Faire'
               },
               {
-                src: '/images/bois-epoxy/galerie/IMG_4029.JPEG',
-                alt: t('wood.gallery.cuttingBoardAlt'),
-                title: t('wood.gallery.cuttingBoardText'),
+                src: '/images/bois-epoxy/galerie/IMG_4056.JPEG',
+                alt: t('wood.gallery.cuttingCNCBoardAlt'),
+                title: t('wood.gallery.cuttingCNCBoardText'),
                 category: 'Planches & Art de la table',
                 categoryLabel: 'Art de la Table',
                 text: 'Bois Massif, Époxy & Huile Naturelle',
                 badge: 'Finition Fine',
                 span: 'large'
               },
-              {
-                src: '/images/bois-epoxy/galerie/IMG_3705.JPEG',
-                alt: t('wood.gallery.cuttingBoardAlt'),
-                title: t('wood.gallery.cuttingBoardText'),
-                /*title: t('wood.gallery.ouvres-bouteillesTitle'),*/
-                category: 'Planches & Art de la table',
-                categoryLabel: 'Ouvres-bouteilles',
-                text: t('wood.gallery.ouvres-bouteillesText'),
-                badge: 'Artisanat'
-              },
-              {
-                src: '/images/bois-epoxy/galerie/IMG_3290.JPEG',
-                alt: t('wood.gallery.charcuterieBoardAlt'),
-                title: 'Planches à charcuterie en époxy',
-                category: 'Planches & Art de la table',
-                categoryLabel: 'Planches',
-                text: 'époxy',
-                badge: 'Usage Quotidien'
-              },
-              {
-                src: '/images/bois-epoxy/galerie/IMG_3610.JPEG',
-                alt: t('wood.gallery.charcuterieBoardAlt'),
-                title: t('wood.gallery.charcuterieBoardText'),
-                category: 'Planches & Art de la table',
-                categoryLabel: 'Planches',
-                text: 'Mise en valeur du veinage naturel',
-                badge: 'Pièce Unique'
-              },
-              {
-                src: '/images/bois-epoxy/galerie/IMG_3625.JPEG',
-                alt: t('wood.gallery.cuttingBoardAlt'),
-                title: t('wood.gallery.cuttingBoardText'),
-                category: 'Planches & Art de la table',
-                categoryLabel: 'Cuisine',
-                text: 'Finition Protectrice & Alimentaire',
-                badge: 'Sur Mesure'
-              },
-                            {
-                src: '/images/bois-epoxy/galerie/IMG_0770.png',
-                alt: t('wood.gallery.cuttingBoardAlt'),
-                title: t('wood.gallery.cuttingBoardText'),
-                category: 'Planches & Art de la table',
-                categoryLabel: 'Cuisine',
-                text: 'Finition Protectrice & Alimentaire',
-                badge: 'Sur Mesure'
-              },
+                            
               
-              {
-                src: '/images/bois-epoxy/galerie/IMG_3293.JPEG',
-                alt: t('wood.gallery.accessoriesAlt'),
-                title: 'Accessoire Décoratif Époxy',
-                category: 'Planches & Art de la table',
-                categoryLabel: 'Planches',
-                text: 'Incrustations Subtiles & Polissage',
-                badge: 'Atelier BREDDY'
-              },
-              {
-                src: '/images/bois-epoxy/galerie/IMG_3288.JPEG',
-                alt: t('wood.gallery.charcuterieBoardAlt'),
-                title: t('wood.gallery.charcuterieBoardText'),
-                category: 'Planches & Art de la table',
-                categoryLabel: 'Planches',
-                text: 'Mise en valeur du veinage naturel',
-                badge: 'Pièce Unique'
-              },
-              {
-                src: '/images/bois-epoxy/galerie/IMG_3701.JPEG',
-                alt: t('wood.gallery.cuttingBoardAlt'),
-                title: t('wood.gallery.cuttingBoardText'),
-                category: 'Planches & Art de la table',
-                categoryLabel: 'Cuisine',
-                text: 'Finition Protectrice & Alimentaire',
-                badge: 'Sur Mesure'
-              },
-              {
-                src: '/images/bois-epoxy/galerie/IMG_2547.JPEG',
-                alt: t('wood.gallery.cuttingBoardAlt'),
-                title: t('wood.gallery.cuttingBoardText'),
-                category: 'Planches & Art de la table',
-                categoryLabel: 'Cuisine',
-                text: 'Finition Protectrice & Alimentaire',
-                badge: 'Sur Mesure'
-              },
-              {
-                src: '/images/bois-epoxy/galerie/IMG_3270.JPEG',
-                alt: t('wood.gallery.ouvres-bouteillesTitle'),
-                
-                title: t('wood.gallery.ouvres-bouteillesTitle'),
-                category: 'Planches & Art de la table',
-                categoryLabel: 'Ouvres-bouteilles',
-                text: t('wood.gallery.ouvres-bouteillesText'),
-                badge: 'Artisanat'
-              },
+              
 
               {
                 src: '/images/bois-epoxy/galerie/IMG_3294.JPEG',
                 alt: t('wood.gallery.accessoriesAlt'),
-                title: 'Accessoire Décoratif Époxy',
+                title: 'Planche murale Océan',
                 category: 'Décoration & Accessoires',
                 categoryLabel: 'Accessoires',
                 text: 'Finition Fine & Polissage Artisanal',
@@ -283,7 +193,7 @@ usePageSeo({
                 text: 'Loupe de Bois & Polissage Miroir',
                 badge: 'Petite Série.',
                 span: 'large'
-              },*/
+              },
               {
                 src: '/images/bois-epoxy/galerie/IMG_3637.JPEG',
                 alt: t('wood.gallery.jewelryAlt'),
@@ -293,24 +203,131 @@ usePageSeo({
                 text: t('wood.gallery.jewelryText'),
                 badge: 'Fait Main',
                 span: 'large'
-              },
+              },*/
               {
                 src: '/images/bois-epoxy/galerie/IMG_3643.JPEG',
-                alt: t('wood.gallery.accessoriesAlt'),
-                title: t('wood.gallery.accessoriesTitle'),
+                alt: t('wood.gallery.clesAlt'),
+                title: t('wood.gallery.clesTitle'),
                 category: 'Décoration & Accessoires',
                 categoryLabel: 'Accessoires',
-                text: t('wood.gallery.accessoriesText'),
+                text: t('wood.gallery.clesText'),
                 badge: 'Création Unique'
               },
               {
                 src: '/images/bois-epoxy/galerie/IMG_3642.JPEG',
                 alt: t('wood.gallery.jewelryAlt'),
-                title: 'Collection de Bijoux Résine',
+                title: t('wood.gallery.jewelryTitle'),
                 category: 'Décoration & Accessoires',
                 categoryLabel: 'Bijoux',
                 text: 'Variations de Teintes & Profondeur',
                 badge: 'Granby'
+              },
+              {
+                src: '/images/bois-epoxy/galerie/IMG_3298.JPEG',
+                alt: t('wood.gallery.jewelryAlt'),
+                title:  t('wood.gallery.jewelryTitle'),
+                category: 'Décoration & Accessoires',
+                categoryLabel: 'Bijoux',
+                text: 'Variations de Teintes & Profondeur',
+                badge: 'Granby'
+              },
+{
+                src: '/images/bois-epoxy/galerie/IMG_3705.JPEG',
+                alt: t('wood.gallery.cuttingBoardAlt'),
+                title: t('wood.gallery.cuttingBoardText'),
+                /*title: t('wood.gallery.ouvres-bouteillesTitle'),*/
+                category: 'Planches & Art de la table',
+                categoryLabel: 'Ouvres-bouteilles',
+                text: t('wood.gallery.ouvres-bouteillesText'),
+                badge: 'Artisanat'
+              },
+              {
+                src: '/images/bois-epoxy/galerie/IMG_3290.JPEG',
+                alt: t('wood.gallery.charcuterieBoardAlt'),
+                title: 'Planche tournante à charcuterie Océan',
+                category: 'Planches & Art de la table',
+                categoryLabel: 'Planches',
+                text: 'époxy',
+                badge: 'Usage Quotidien'
+              },
+              {
+                src: '/images/bois-epoxy/galerie/IMG_3610.JPEG',
+                alt: t('wood.gallery.charcuterieBoardAlt'),
+                title: t('wood.gallery.charcuterieBoardText'),
+                category: 'Planches & Art de la table',
+                categoryLabel: 'Planches',
+                text: 'Mise en valeur du veinage naturel',
+                badge: 'Pièce Unique'
+              },
+              
+              {
+                src: '/images/bois-epoxy/galerie/IMG_3625.JPEG',
+                alt: t('wood.gallery.cuttingBoardAlt'),
+                title: t('wood.gallery.cuttingBoardText'),
+                category: 'Planches & Art de la table',
+                categoryLabel: 'Cuisine',
+                text: 'Finition Protectrice & Alimentaire',
+                badge: 'Sur Mesure'
+              },
+              
+              {
+                src: '/images/bois-epoxy/galerie/IMG_3293.JPEG',
+                alt: t('wood.gallery.accessoriesAlt'),
+                title: 'Sous verre coquillage en époxy',
+                category: 'Planches & Art de la table',
+                categoryLabel: 'Planches',
+                text: 'Incrustations Subtiles & Polissage',
+                badge: 'Atelier BREDDY'
+              },
+              
+              {
+                src: '/images/bois-epoxy/galerie/IMG_0770.png',
+                alt: t('wood.gallery.cuttingCNCBoardAlt'),
+                title: t('wood.gallery.cuttingCNCBoardText'),
+                category: 'Planches & Art de la table',
+                categoryLabel: 'Cuisine',
+                text: 'Finition Protectrice & Alimentaire',
+                badge: 'Sur Mesure'
+              },
+              {
+                src: '/images/bois-epoxy/galerie/IMG_3288.JPEG',
+                alt: t('wood.gallery.charcuterieBoardAlt'),
+                title: t('wood.gallery.charcuterieBoardText'),
+                category: 'Planches & Art de la table',
+                categoryLabel: 'Planches',
+                text: 'Mise en valeur du veinage naturel',
+                badge: 'Pièce Unique'
+              },
+              
+              {
+                src: '/images/bois-epoxy/galerie/IMG_3701.JPEG',
+                alt: t('wood.gallery.cuttingBoardAlt'),
+                title: t('wood.gallery.cuttingBoardText'),
+                category: 'Planches & Art de la table',
+                categoryLabel: 'Cuisine',
+                text: 'Finition Protectrice & Alimentaire',
+                badge: 'Sur Mesure'
+              },
+              
+              {
+                src: '/images/bois-epoxy/galerie/IMG_2547.JPEG',
+                alt: t('wood.gallery.cutting2BoardAlt'),
+                title: t('wood.gallery.cutting2BoardText'),
+                category: 'Planches & Art de la table',
+                categoryLabel: 'Cuisine',
+                text: 'Finition Protectrice & Alimentaire',
+                badge: 'Sur Mesure'
+              },
+              
+              {
+                src: '/images/bois-epoxy/galerie/IMG_3270.JPEG',
+                alt: t('wood.gallery.ouvres-bouteillesTitle'),
+                
+                title: t('wood.gallery.ouvres-bouteillesTitle'),
+                category: 'Planches & Art de la table',
+                categoryLabel: 'Ouvres-bouteilles',
+                text: t('wood.gallery.ouvres-bouteillesText'),
+                badge: 'Artisanat'
               }
             ]"
           />

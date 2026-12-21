@@ -14,7 +14,7 @@ usePageSeo({
 
 <template>
   <div>
-    <HeroBanner
+    <PageHero
       :eyebrow="t('metal.hero.eyebrow')"
       :title="t('metal.hero.title')"
       :description="t('metal.hero.description')"

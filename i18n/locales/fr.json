@@ -43,7 +43,7 @@
     "history": {
       "eyebrow": "Notre histoire",
       "title": "Une passion devenue un atelier.",
-      "p1": "Créé en avril 2024 à l’initiative d’Eric Lapierre, d’abord comme un passe-temps, L’atelier BREDDY Inc. a grandi autour d’une passion pour la création et la fabrication.",
+      "p1": "Crée à l’initiative d’Eric Lapierre, d’abord comme un passe-temps, L’atelier BREDDY Inc. a grandi autour d’une passion pour la création et la fabrication.",
       "p2": "En juillet 2025, cette activité devient officiellement une entreprise. Aujourd’hui, Eric Lapierre et Annie Paré, copropriétaires, font évoluer l’atelier à Granby avec une approche fondée sur le sur mesure et la polyvalence.",
       "p3": "Conception et impression 3D, soudure et métal, travail du bois et époxy : plusieurs expertises peuvent être réunies dans un même projet afin de garder une vision cohérente du besoin jusqu’à la réalisation finale."
     },
@@ -129,7 +129,7 @@
     "gallery": {
       "eyebrow": "Galerie de créations",
       "title": "Des réalisations sur mesure d’exception.",
-      "text": "Parcourez nos tables ríos, jeux d’échecs, planches gastronomiques et bijoux artisanaux nés de la rencontre du bois noble et de la résine époxy.",
+      "text": "Parcourez nos tables , jeux d’échecs, planches gastronomiques et bijoux artisanaux nés de la rencontre du bois noble et de la résine époxy.",
       "tableAlt": "Table en bois et résine époxy",
       "tableTitle": "Tables sur mesure",
       "tableText": "Des pièces conçues selon les dimensions, le bois, les couleurs et le style recherchés.",
@@ -139,8 +139,8 @@
       "chessText": "Le bois et l’époxy permettent de créer des pièces uniques, pensées pour leur caractère autant que pour leur utilisation.",
 
       "chessDetailAlt": "Détail d’un jeu d’échecs en bois et résine époxy",
-      "chessDetailTitle": "Le détail fait la différence",
-      "chessDetailText": "Les veinures du bois, les couleurs et la profondeur de l’époxy donnent à chaque réalisation une identité propre.",
+      "chessDetailTitle": "Échiquier (ou Jeux d’échec) en bois et époxy",
+      "chessDetailText": "Échiquier (ou Jeux d’échec) en bois et époxy",
 
       "accessoriesAlt": "Accessoire personnalisé en bois",
       "accessoriesTitle": "Accessoires",
@@ -148,20 +148,32 @@
 
       "cuttingBoardAlt": "Planche à découper en bois",
       "cuttingBoardTitle": "Planches à découper",
-      "cuttingBoardText": "Des pièces conçues pour mettre en valeur le bois tout en répondant aux besoins du quotidien.",
+      "cuttingBoardText": "Planche à découper en bois et époxy",
+
+      "cutting2BoardAlt": "Planche à découpé avec texte personnalisé",
+      "cutting2BoardTitle": "Planche à découpé avec texte personnalisé",
+      "cutting2BoardText": "Planche à découpé avec texte personnalisé",
+
+      "cuttingCNCBoardAlt": "Planche à découper en bois et époxy avec Gravure CNC",
+      "cuttingCNCBoardTitle": "Planche à découper en bois et époxy avec Gravure CNC",
+      "cuttingCNCBoardText": "Planche à découper en bois et époxy avec Gravure CNC",      
 
       "charcuterieBoardAlt": "Planche à charcuterie",
-      "charcuterieBoardTitle": "Planches à charcuterie",
-      "charcuterieBoardText": "Planches à charcuterie.",
+      "charcuterieBoardTitle": "Planche à charcuterie en epoxy",
+      "charcuterieBoardText": "Planches à charcuterie",
 
 
-      "jewelryAlt": "Bijou artisanal en bois et résine",
-      "jewelryTitle": "Bijoux",
+      "jewelryAlt": "Boucle d’oreilles en époxy",
+      "jewelryTitle": "Boucle d’oreilles en époxy",
       "jewelryText": "De petites créations personnalisées.",
 
-      "ouvres-bouteillesAlt": "ouvres-bouteilles personalisé",
-      "ouvres-bouteillesTitle": "ouvres-bouteilles",
-      "ouvres-bouteillesText": "ouvres-bouteilles époxy"
+      "clesAlt": "Porte clés en époxy",
+      "clesTitle": "Porte clés en époxy",
+      "clesText": "Porte clés en époxy",
+
+      "ouvres-bouteillesAlt": "Ouvres-bouteilles personalisé",
+      "ouvres-bouteillesTitle": "Ouvre-bouteille en epoxy avec attache macramé",
+      "ouvres-bouteillesText": "Ouvres-bouteilles époxy"
 
     },
     "material": {
@@ -248,7 +260,7 @@
     },
     "gallery": {
       "eyebrow": "Galerie",
-      "title": "De l’idée à l’objet",
+      "title": "De l’idée à l’objet:",
       "text": "Découvrez nos esquisses de modélisation 3D et les pièces concrètes réalisées à l’atelier.",
       "placeholderAlt": "Emplacement réservé à une photo de conception ou d’impression 3D",
       "filters": {
@@ -258,20 +270,26 @@
       },
       "conceptionTag": "Conception · Esquisse 3D",
       "realisationTag": "Réalisation · Pièce finie",
-      "adresseTitle": "Adresse 3D sur mesure",
+      "adresseTitle": "Adresse 3D esquisse",
       "adresseAlt": "Numéro d’adresse personnalisé en 3D",
       "campingTitle": "Couverts de camping",
       "campingAlt": "Couverts de camping conçus et imprimés en 3D",
       "octaneTitle": "Pièce Octane",
       "octaneAlt": "Modèle et pièce imprimée Octane en 3D",
-      "shooterTitle": "Plateau de shooter",
+      "shooterTitle": "Plateau de shooter esquisse",
       "shooterAlt": "Plateau de shooter personnalisé conçu en 3D",
-      "scieTitle": "Pièce pour scie à ruban",
+      "scieTitle": "Bague de guidage- Scie à ruban",
       "scieAlt": "Pièce technique de remplacement pour scie à ruban",
       "porteClesTitle": "Porte-clés en résine",
       "porteClesAlt": "Porte-clés personnalisé en résine et impression 3D",
       "customTitle": "Impression 3D sur mesure",
-      "customAlt": "Pièce fonctionnelle imprimée en 3D à l’atelier"
+      "customAlt": "Pièce fonctionnelle imprimée en 3D à l’atelier",
+
+      "passeTitle": "Passe-tuyaux anti-intrusion – Roulotte",
+      "passeAlt": "Passe-tuyaux anti-intrusion – Roulotte",
+
+      "gearTitle":"Gear pour moteur de ventilation",
+      "gearAlt":"Gear pour moteur de ventilation"
     },
     "printing": {
       "eyebrow": "L'impression 3D au-delà du prototype",
