@@ -144,7 +144,7 @@ usePageSeo({
                 span: 'large'
               },
               {
-                src: '/images/bois-epoxy/galerie/IMG_2186.jpeg',
+                src: '/images/bois-epoxy/galerie/IMG_2186.JPEG',
                 alt: t('wood.gallery.chessAlt'),
                 title: t('wood.gallery.chessTitle'),
                 category: 'Jeux & Échecs',
@@ -162,7 +162,7 @@ usePageSeo({
                 badge: 'Savoir-Faire'
               },
               {
-                src: '/images/bois-epoxy/galerie/IMG_4056.JPEG',
+                src: '/images/bois-epoxy/galerie/IMG_4056.jpeg',
                 alt: t('wood.gallery.cuttingCNCBoardAlt'),
                 title: t('wood.gallery.cuttingCNCBoardText'),
                 category: 'Planches & Art de la table',
