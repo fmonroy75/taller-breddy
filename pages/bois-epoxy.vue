@@ -18,7 +18,7 @@ usePageSeo({
       :eyebrow="t('wood.hero.eyebrow')"
       :title="t('wood.hero.title')"
       :description="t('wood.hero.description')"
-      image="/images/bois-epoxy/hero/portada.png"
+      image="/images/bois-epoxy/hero/portada.PNG"
       :image-alt="t('wood.hero.imageAlt')"
     />
 
@@ -116,7 +116,7 @@ usePageSeo({
                 badge: 'Sur Mesure'
               },
               {
-                src: '/images/bois-epoxy/galerie/IMG_1222.JPEG',
+                src: '/images/bois-epoxy/galerie/IMG_1222.jpeg',
                 alt: t('wood.gallery.tableAlt'),
                 title: 'Table de salon',
                 category: 'Tables & Mobilier',
@@ -144,7 +144,7 @@ usePageSeo({
                 span: 'large'
               },
               {
-                src: '/images/bois-epoxy/galerie/IMG_2186.JPEG',
+                src: '/images/bois-epoxy/galerie/IMG_2186.jpeg',
                 alt: t('wood.gallery.chessAlt'),
                 title: t('wood.gallery.chessTitle'),
                 category: 'Jeux & Échecs',
