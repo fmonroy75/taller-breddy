@@ -24,20 +24,17 @@ const props = withDefaults(defineProps<Props>(), {
       props.compact
         ? 'min-h-[48svh] md:min-h-[56vh]'
         : 'min-h-[68svh] md:min-h-[76vh]'
-    "
+    " 
   >
     <!-- Image de fond -->
-    <div
-      v-if="props.image"
-      class="absolute inset-0 -z-30"
-    >
-      <img
-        :src="useAssetPath(props.image)"
-        :alt="props.imageAlt || props.title"
-        class="h-full w-full object-cover object-center md:object-contain md:object-right"
-        :fetchpriority="props.compact ? 'auto' : 'high'"
-      >
-    </div>
+<div v-if="props.image" class="absolute inset-0 -z-30">
+  <img
+    :src="useAssetPath(props.image)"
+    :alt="props.imageAlt || props.title"
+    class="hero-image absolute right-0 top-0 h-full w-full object-cover md:w-auto md:max-w-none"
+    :fetchpriority="props.compact ? 'auto' : 'high'"
+  >
+</div>
 
     <!-- Fond décoratif sans image -->
     <div
@@ -106,59 +103,36 @@ const props = withDefaults(defineProps<Props>(), {
     </div>
   </section>
 </template>
-
 <style scoped>
-/* ==========================================
-   IMAGE FADE TO CHARCOAL
-   Fusion progressive vers le fond #171717
-========================================== */
-
-.hero-image-fade {
-  background:
-    /* Dégradé horizontal */
-    linear-gradient(
-      90deg,
-      #171717 0%,
-      rgba(23, 23, 23, 0.98) 12%,
-      rgba(23, 23, 23, 0.88) 38%,
-      rgba(23, 23, 23, 0.58) 65%,
-      rgba(23, 23, 23, 0.18) 70%,
-      transparent 100%
-    ),
-
-    /* Dégradé vertical inférieur */
-    linear-gradient(
-      0deg,
-      rgba(23, 23, 23, 0.85) 0%,
-      rgba(23, 23, 23, 0.25) 40%,
-      transparent 75%
-    );
+/* Escritorio: la foto se desvanece desde su propio borde */
+@media (min-width: 768px) {
+  .hero-image {
+    -webkit-mask-image: linear-gradient(90deg,
+      transparent 0%, rgb(0 0 0 / .03) 5%, rgb(0 0 0 / .16) 13%,
+      rgb(0 0 0 / .5) 25%, rgb(0 0 0 / .84) 37%,
+      rgb(0 0 0 / .97) 45%, #000 50%);
+    mask-image: linear-gradient(90deg,
+      transparent 0%, rgb(0 0 0 / .03) 5%, rgb(0 0 0 / .16) 13%,
+      rgb(0 0 0 / .5) 25%, rgb(0 0 0 / .84) 37%,
+      rgb(0 0 0 / .97) 45%, #000 50%);
+  }
 }
 
-/* ==========================================
-   MOBILE FIRST
-========================================== */
+/* Capa suave para que el texto se lea */
+.hero-image-fade {
+  background: linear-gradient(90deg,
+    rgb(23 23 23 / .9) 0%, rgb(23 23 23 / .75) 20%,
+    rgb(23 23 23 / .45) 40%, rgb(23 23 23 / .18) 55%,
+    rgb(23 23 23 / .04) 68%, transparent 78%);
+}
 
+/* Móvil: la foto llena el hero y se funde hacia abajo */
 @media (max-width: 767px) {
   .hero-image-fade {
-    background:
-      /* Fusion horizontale */
-      linear-gradient(
-        90deg,
-        #171717 0%,
-        rgba(23, 23, 23, 0.88) 25%,
-        rgba(23, 23, 23, 0.35) 65%,
-        transparent 100%
-      ),
-
-      /* Fusion inférieure plus prononcée */
-      linear-gradient(
-        0deg,
-        #171717 0%,
-        rgba(23, 23, 23, 0.88) 30%,
-        rgba(23, 23, 23, 0.25) 70%,
-        transparent 100%
-      );
+    background: linear-gradient(0deg,
+      #171717 0%, rgb(23 23 23 / .9) 22%,
+      rgb(23 23 23 / .6) 45%, rgb(23 23 23 / .25) 70%,
+      transparent 100%);
   }
 }
 </style>
