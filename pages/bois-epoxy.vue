@@ -237,7 +237,7 @@ usePageSeo({
                 title: t('wood.gallery.cuttingBoardText'),
                 /*title: t('wood.gallery.ouvres-bouteillesTitle'),*/
                 category: 'Planches & Art de la table',
-                categoryLabel: 'Ouvres-bouteilles',
+                categoryLabel: 'Planches',
                 text: t('wood.gallery.ouvres-bouteillesText'),
                 badge: 'Artisanat'
               },
@@ -252,8 +252,8 @@ usePageSeo({
               },
               {
                 src: '/images/bois-epoxy/galerie/IMG_3610.JPEG',
-                alt: t('wood.gallery.charcuterieBoardAlt'),
-                title: t('wood.gallery.charcuterieBoardText'),
+                alt: t('wood.gallery.cuttingBoardAlt'),
+                title: t('wood.gallery.cuttingBoardText'),
                 category: 'Planches & Art de la table',
                 categoryLabel: 'Planches',
                 text: 'Mise en valeur du veinage naturel',

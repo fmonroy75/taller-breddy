@@ -150,9 +150,9 @@
       "cuttingBoardTitle": "Planches à découper",
       "cuttingBoardText": "Planche à découper en bois et époxy",
 
-      "cutting2BoardAlt": "Planche à découpé avec texte personnalisé",
-      "cutting2BoardTitle": "Planche à découpé avec texte personnalisé",
-      "cutting2BoardText": "Planche à découpé avec texte personnalisé",
+      "cutting2BoardAlt": "Planche à découper avec texte personnalisé",
+      "cutting2BoardTitle": "Planche à découper avec texte personnalisé",
+      "cutting2BoardText": "Planche à découper avec texte personnalisé",
 
       "cuttingCNCBoardAlt": "Planche à découper en bois et époxy avec Gravure CNC",
       "cuttingCNCBoardTitle": "Planche à découper en bois et époxy avec Gravure CNC",
@@ -260,7 +260,7 @@
     },
     "gallery": {
       "eyebrow": "Galerie",
-      "title": "De l’idée à l’objet:",
+      "title": "De l’idée à l’objet.",
       "text": "Découvrez nos esquisses de modélisation 3D et les pièces concrètes réalisées à l’atelier.",
       "placeholderAlt": "Emplacement réservé à une photo de conception ou d’impression 3D",
       "filters": {
@@ -295,7 +295,7 @@
       "eyebrow": "L'impression 3D au-delà du prototype",
       "title": "Des pièces utiles, pas seulement des essais.",
       "p1": "L’impression 3D peut servir à fabriquer des pièces fonctionnelles, supports, adaptateurs, boîtiers, accessoires, pièces de remplacement, créations personnalisées et petites séries.",
-      "p2": "Nous travaillons notamment avec le PLA, le PETG, l’ASA ainsi que le Nylon (fil de carbone). Le matériau est choisi selon l’utilisation de la pièce, son environnement et les caractéristiques recherchées.",
+      "p2": "Nous travaillons notamment avec le PLA, le PETG, l’ASA, le PTU ainsi que le Nylon (fil de carbone). Le matériau est choisi selon l’utilisation de la pièce, son environnement et les caractéristiques recherchées.",
       "p3Title": "Une pièce difficile à trouver?",
       "p3": "Lorsqu’une pièce est brisée ou n’est plus disponible, il peut être possible d’en concevoir une nouvelle version adaptée à son utilisation.",
       "p4Title": "Une seule pièce ou plusieurs?",
