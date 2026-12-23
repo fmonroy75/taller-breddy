@@ -116,7 +116,7 @@ usePageSeo({
                 badge: 'Sur Mesure'
               },
               {
-                src: '/images/bois-epoxy/galerie/IMG_1222.jpeg',
+                src: '/images/bois-epoxy/galerie/IMG_1222.JPEG',
                 alt: t('wood.gallery.tableAlt'),
                 title: 'Table de salon',
                 category: 'Tables & Mobilier',
