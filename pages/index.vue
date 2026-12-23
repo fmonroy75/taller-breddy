@@ -71,7 +71,7 @@ const services = [
               { src: '/images/bois-epoxy/galerie/mesa.PNG', alt: t('home.gallery.tableAlt'), title: t('home.gallery.tableTitle'), text: t('home.gallery.tableText'), category: 'wood&epoxy' },
               { src: '/images/bois-epoxy/galerie/IMG_2186.JPEG', alt: t('home.gallery.chessAlt'), title: t('home.gallery.chessTitle'), text: t('home.gallery.chessText'), category: 'wood&epoxy' },
               { src: '/images/bois-epoxy/galerie/IMG_4034.JPEG', alt: t('home.gallery.epoxyAlt'), title: t('home.gallery.epoxyTitle'), text: t('home.gallery.epoxyText'), category: 'wood&epoxy' },
-              { src: '/images/bois-epoxy/galerie/IMG_1222.JPEG', alt: t('home.gallery.tableAlt'), title: t('home.gallery.tableTitle'), text: t('home.gallery.tableText'), category: 'wood&epoxy' },
+              { src: '/images/bois-epoxy/galerie/IMG1222.JPEG', alt: t('home.gallery.tableAlt'), title: t('home.gallery.tableTitle'), text: t('home.gallery.tableText'), category: 'wood&epoxy' },
               { src: '/images/bois-epoxy/galerie/IMG_2547.JPEG', alt: t('home.gallery.epoxyAlt'), title: t('home.gallery.epoxyTitle'), text: t('home.gallery.epoxyText'), category: 'wood&epoxy' },              
               { src: '/images/bois-epoxy/galerie/IMG_3290.JPEG', alt: t('home.gallery.epoxyAlt'), title: t('home.gallery.epoxyTitle'), text: t('home.gallery.epoxyText'), category: 'wood&epoxy' },                 
               { src: '/images/bois-epoxy/galerie/IMG_3293.JPEG', alt: t('home.gallery.epoxyAlt'), title: t('home.gallery.epoxyTitle'), text: t('home.gallery.epoxyText'), category: 'wood&epoxy' },   
