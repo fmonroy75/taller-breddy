@@ -4,6 +4,7 @@ const { locale } = useI18n()
 const doc = computed(() => privacy[locale.value.startsWith('en') ? 'en' : 'fr'])
 // Pegar aquí la misma ruta de imagen que usa la página de contacto
 const heroImage = "/images/accueil/contact.png"
+
 useHead(() => ({ title: doc.value.title }))
 </script>
 
