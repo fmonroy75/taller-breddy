@@ -146,7 +146,10 @@ const localePath = useLocalePath()
       </div>
 
       <div class="mt-10 flex flex-col gap-3 border-t border-white/10 pt-6 text-[10px] uppercase tracking-[.14em] text-breddy-stone/45 md:mt-14 md:flex-row md:items-center md:justify-between">
-        <p>© {{ new Date().getFullYear() }} L’atelier BREDDY Inc. {{ t('footer.rights') }}</p>
+        <div class="flex flex-col gap-3 md:flex-row md:items-center md:gap-6">
+          <p>© {{ new Date().getFullYear() }} L’atelier BREDDY Inc. {{ t('footer.rights') }}</p>
+          <NuxtLink :to="localePath('/politique-de-confidentialite')" class="underline underline-offset-4 transition hover:text-breddy-bronze">{{ t('footer.privacy') }}</NuxtLink>
+        </div>
         <p>{{ t('footer.tagline') }}</p>
       </div>
     </div>

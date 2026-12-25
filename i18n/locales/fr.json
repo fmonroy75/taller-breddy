@@ -43,7 +43,7 @@
     "history": {
       "eyebrow": "Notre histoire",
       "title": "Une passion devenue un atelier.",
-      "p1": "Crée à l’initiative d’Eric Lapierre, d’abord comme un passe-temps, L’atelier BREDDY Inc. a grandi autour d’une passion pour la création et la fabrication.",
+      "p1": "Créé à l’initiative d’Eric Lapierre, d’abord comme un passe-temps, L’atelier BREDDY Inc. a grandi autour d’une passion pour la création et la fabrication.",
       "p2": "En juillet 2025, cette activité devient officiellement une entreprise. Aujourd’hui, Eric Lapierre et Annie Paré, copropriétaires, font évoluer l’atelier à Granby avec une approche fondée sur le sur mesure et la polyvalence.",
       "p3": "Conception et impression 3D, soudure et métal, travail du bois et époxy : plusieurs expertises peuvent être réunies dans un même projet afin de garder une vision cohérente du besoin jusqu’à la réalisation finale."
     },
@@ -100,7 +100,7 @@
     "hero": {
       "eyebrow": "Bois & Époxy",
       "title": "Quand le bois rencontre l’époxy.",
-      "description": "Chaque morceau de bois possède ses propres couleurs, veinures et caractère. L’époxy ajoute une autre dimension : couleur, transparence, profondeur et possibilités de personnalisation. En réunissant les deux, ils devient possible de créer des réalisations véeritablement unique.",
+      "description": "Chaque morceau de bois possède ses propres couleurs, veinures et caractère. L’époxy ajoute une autre dimension : couleur, transparence, profondeur et possibilités de personnalisation. En réunissant les deux, il devient possible de créer des réalisations véritablement uniques.",
       "imageAlt": "Création en bois et résine époxy"
     },
     "intro": {
@@ -182,7 +182,7 @@
       "p1": "L’époxy n’a pas besoin d’être présente dans chaque projet. Le bois peut également être travaillé seul afin de mettre en valeur son aspect naturel et créer des réalisations aussi pratiques que décoratives.",
       "p2": "Lorsqu’elle est utilisée, la résine peut être transparente, colorée, opaque ou translucide. Elle peut remplir certaines parties du bois, créer un contraste ou devenir l’élément principal du design.",
       "p3": "Selon la réalisation, le bois et l’époxy peuvent aussi être combinés à du métal ou à des pièces imprimées en 3D lorsque le projet le demande.",
-      "p4": "C'est cette liberté qui permet de créer des projets qui sortent des modèles standart.",
+      "p4": "C'est cette liberté qui permet de créer des projets qui sortent des modèles standards.",
       "restoration": {
         "eyebrow": "Avant et après",
         "title": "Redonner vie plutôt que remplacer.",
@@ -340,6 +340,7 @@
       "message": "Parlez-nous de votre projet",
       "note": "Photos, croquis ou références peuvent être transmis par courriel avec votre demande.",
       "submit": "Préparer ma demande",
+      "sending": "Envoi en cours...",
       "afterSubmit": "Votre demande de courriel a été préparée. Si votre logiciel de messagerie ne s’ouvre pas, écrivez-nous directement à breddy.atelier24{'@'}gmail.com.",
       "email": "Courriel",
       "success": "Votre message a été envoyé avec succès. Merci de nous avoir contactés !",
@@ -357,6 +358,7 @@
     "contact": "Contact",
     "hours": "Lun. – Ven. · 9 h – 17 h",
     "rights": "Tous droits réservés.",
-    "tagline": "Élégant · Moderne · Artisanal · Technique · Sur mesure"
+    "tagline": "Élégant · Moderne · Artisanal · Technique · Sur mesure",
+    "privacy": "Politique de confidentialité"
   }
 }
