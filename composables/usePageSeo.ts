@@ -43,6 +43,7 @@ export const usePageSeo = (options: PageSeoOptions) => {
   useSeoMeta({
     title: () => t(options.titleKey),
     description: () => t(options.descriptionKey),
+    author: 'L’atelier BREDDY Inc.',
     robots: 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1',
     ogTitle: () => t(options.titleKey),
     ogDescription: () => t(options.descriptionKey),
@@ -75,6 +76,7 @@ export const usePageSeo = (options: PageSeoOptions) => {
         '@type': ['LocalBusiness', 'ProfessionalService'],
         '@id': orgId,
         name: 'L’atelier BREDDY Inc.',
+        alternateName: ['L’Atelier Breddy inc.', 'Atelier Breddy', 'BREDDY'],
         url: siteUrl,
         logo: {
           '@type': 'ImageObject',
@@ -90,6 +92,18 @@ export const usePageSeo = (options: PageSeoOptions) => {
         telephone: '+1-514-609-9234',
         email: 'breddy.atelier24@gmail.com',
         priceRange: '$$',
+        sameAs: [
+          'https://www.instagram.com/atelier_breddy/',
+          'https://www.facebook.com/61557737175562/'
+        ],
+        contactPoint: {
+          '@type': 'ContactPoint',
+          telephone: '+1-514-609-9234',
+          email: 'breddy.atelier24@gmail.com',
+          contactType: 'customer service',
+          areaServed: 'CA-QC',
+          availableLanguage: ['French', 'English']
+        },
         address: {
           '@type': 'PostalAddress',
           addressLocality: 'Granby',
@@ -165,6 +179,10 @@ export const usePageSeo = (options: PageSeoOptions) => {
         inLanguage: isEn ? 'en-CA' : 'fr-CA',
         isPartOf: { '@id': websiteId },
         about: { '@id': orgId },
+        speakable: {
+          '@type': 'SpeakableSpecification',
+          cssSelector: ['h1', '.eyebrow', 'main p']
+        },
         primaryImageOfPage: {
           '@type': 'ImageObject',
           url: ogImageUrl,
@@ -221,6 +239,10 @@ export const usePageSeo = (options: PageSeoOptions) => {
 
     return {
       htmlAttrs: { lang: isEn ? 'en-CA' : 'fr-CA' },
+      meta: [
+        { name: 'geo.region', content: 'CA-QC' },
+        { name: 'geo.placename', content: 'Granby' }
+      ],
       link: [
         { rel: 'canonical', href: canonicalUrl.value },
         { rel: 'alternate', hreflang: 'fr-CA', href: frUrl.value },

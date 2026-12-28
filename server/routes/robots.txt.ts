@@ -33,6 +33,12 @@ export default defineEventHandler((event) => {
     'User-agent: Applebot-Extended',
     'Allow: /',
     '',
+    'User-agent: DuckAssistBot',
+    'Allow: /',
+    '',
+    'User-agent: Meta-ExternalAgent',
+    'Allow: /',
+    '',
     `Sitemap: ${siteUrl}/sitemap.xml`,
     `# LLMs overview: ${siteUrl}/llms.txt`,
     ''

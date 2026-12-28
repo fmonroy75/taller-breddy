@@ -8,7 +8,8 @@ export default defineEventHandler((event) => {
     { path: '/bois-epoxy', priority: '0.9', changefreq: 'weekly' },
     { path: '/soudure-metal', priority: '0.9', changefreq: 'weekly' },
     { path: '/conception-3d', priority: '0.9', changefreq: 'weekly' },
-    { path: '/contact', priority: '0.8', changefreq: 'monthly' }
+    { path: '/contact', priority: '0.8', changefreq: 'monthly' },
+    { path: '/politique-de-confidentialite', priority: '0.3', changefreq: 'yearly' }
   ]
 
   const urls = routes.flatMap((r) => {

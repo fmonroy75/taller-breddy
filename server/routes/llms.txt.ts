@@ -15,6 +15,8 @@ export default defineEventHandler((event) => {
 - **Email:** breddy.atelier24@gmail.com
 - **Hours:** Monday to Friday, 9:00 AM – 5:00 PM (EST/EDT)
 - **Languages:** Français (fr-CA), English (en-CA)
+- **Instagram:** https://www.instagram.com/atelier_breddy/
+- **Facebook:** https://www.facebook.com/61557737175562/
 
 ## Core Services
 
@@ -38,6 +40,7 @@ export default defineEventHandler((event) => {
 - [Soudure & Métal](${siteUrl}/soudure-metal): Custom welding, metal fabrication, repair, and multi-material assemblies.
 - [Conception & Impression 3D](${siteUrl}/conception-3d): 3D CAD design, 3D printing materials, prototypes, and finished realizations.
 - [Contact](${siteUrl}/contact): Quote request form and contact details in Granby, QC.
+- [Politique de confidentialité](${siteUrl}/politique-de-confidentialite): Privacy policy (Quebec Law 25 compliance).
 
 ## Canonical Pages (English)
 - [Home](${siteUrl}/en): Workshop overview, story, services, and portfolio gallery.
@@ -45,9 +48,17 @@ export default defineEventHandler((event) => {
 - [Welding & Metal](${siteUrl}/en/soudure-metal): Welding, metal fabrication, repair, and custom parts.
 - [3D Design & Printing](${siteUrl}/en/conception-3d): 3D modeling, 3D printing, replacement parts, and portfolio.
 - [Contact](${siteUrl}/en/contact): Quote request form and workshop contact information.
+- [Privacy Policy](${siteUrl}/en/politique-de-confidentialite): Privacy policy (Quebec Law 25 compliance).
+
+## Frequently Asked Questions (AEO Reference)
+- **Can multiple techniques be combined in one project?** Yes. L’atelier BREDDY Inc. combines woodworking, epoxy resin, CNC engraving, metal fabrication/welding, and 3D design/printing in a single custom project.
+- **Does L’atelier BREDDY Inc. offer CNC engraving?** Yes. Custom names, logos, lettering, patterns, and cutouts can be CNC-engraved on wood and combined with epoxy inlays.
+- **Can an existing wood or epoxy table be restored instead of replaced?** Yes. Preparation, sanding, and refinishing steps can repair surface wear and restore the piece's appearance.
+- **Can broken or discontinued parts be reproduced in 3D?** Yes. From a photo, sketch, or existing part, a replacement version can be modeled and printed in PLA, PETG, ASA, or Carbon-Fiber Nylon, for a single part or a small batch without a mould.
 
 ## Machine-Readable Resources
 - [Sitemap](${siteUrl}/sitemap.xml)
 - [Robots](${siteUrl}/robots.txt)
+- [Open Graph Card](${siteUrl}/images/og-breddy.jpg)
 `
 })

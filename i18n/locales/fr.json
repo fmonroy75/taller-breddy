@@ -2,11 +2,11 @@
   "seo": {
     "home": {
       "title": "L’atelier BREDDY Inc. — Conception, fabrication et projets sur mesure",
-      "description": "À Granby, L’atelier BREDDY Inc. réunit conception et impression 3D, soudure et métal, travail du bois et époxy pour réaliser des projets sur mesure."
+      "description": "À Granby, L’atelier BREDDY Inc. réunit conception et impression 3D, soudure et métal, bois et époxy ainsi que gravure et usinage CNC pour vos projets sur mesure."
     },
     "wood": {
       "title": "Bois & Époxy — L’atelier BREDDY Inc.",
-      "description": "Tables, planches, jeux, accessoires, créations personnalisées et restaurations en bois et époxy à Granby."
+      "description": "Tables rivière, planches, jeux, bijoux, gravure et usinage CNC et restaurations en bois et époxy sur mesure à Granby."
     },
     "metal": {
       "title": "Soudure & Métal — L’atelier BREDDY Inc.",
@@ -14,11 +14,15 @@
     },
     "threed": {
       "title": "Conception & Impression 3D — L’atelier BREDDY Inc.",
-      "description": "Conception 3D, prototypage, pièces fonctionnelles, pièces de remplacement et petites séries à Granby."
+      "description": "Conception 3D, prototypage, pièces fonctionnelles, pièces de remplacement et petites séries en PLA, PETG, ASA et Nylon carbone à Granby."
     },
     "contact": {
       "title": "Contact — L’atelier BREDDY Inc.",
-      "description": "Parlez-nous de votre projet. L’atelier BREDDY Inc. est situé à Granby, au Québec."
+      "description": "Demandez une soumission ou parlez-nous de votre projet sur mesure. L’atelier BREDDY Inc. est situé à Granby, au Québec."
+    },
+    "privacy": {
+      "title": "Politique de confidentialité — L’atelier BREDDY Inc.",
+      "description": "Politique de protection des renseignements personnels de L’atelier BREDDY Inc. conformément à la Loi 25 du Québec."
     }
   },
   "nav": {

@@ -2,11 +2,11 @@
   "seo": {
     "home": {
       "title": "L’atelier BREDDY Inc. — Custom design, fabrication and projects",
-      "description": "In Granby, L’atelier BREDDY Inc. brings together 3D design and printing, welding and metalwork, woodworking and epoxy for custom projects."
+      "description": "In Granby, L’atelier BREDDY Inc. brings together 3D design and printing, welding and metalwork, woodworking, epoxy and CNC engraving for custom projects."
     },
     "wood": {
       "title": "Wood & Epoxy — L’atelier BREDDY Inc.",
-      "description": "Custom tables, boards, games, accessories, personalized creations and restorations in wood and epoxy in Granby."
+      "description": "Custom river tables, boards, games, jewelry, CNC engraving and machining, and wood and epoxy restorations in Granby."
     },
     "metal": {
       "title": "Welding & Metal — L’atelier BREDDY Inc.",
@@ -14,11 +14,15 @@
     },
     "threed": {
       "title": "3D Design & Printing — L’atelier BREDDY Inc.",
-      "description": "3D design, prototyping, functional parts, replacement parts and small production runs in Granby."
+      "description": "3D design, prototyping, functional parts, replacement parts and small production runs in PLA, PETG, ASA and carbon-fiber Nylon in Granby."
     },
     "contact": {
       "title": "Contact — L’atelier BREDDY Inc.",
-      "description": "Tell us about your project. L’atelier BREDDY Inc. is located in Granby, Quebec."
+      "description": "Request a quote or tell us about your custom project. L’atelier BREDDY Inc. is located in Granby, Quebec."
+    },
+    "privacy": {
+      "title": "Privacy Policy — L’atelier BREDDY Inc.",
+      "description": "Privacy and personal information protection policy of L’atelier BREDDY Inc. in compliance with Quebec Law 25."
     }
   },
   "nav": {
