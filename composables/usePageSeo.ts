@@ -15,7 +15,7 @@ export const usePageSeo = (options: PageSeoOptions) => {
   const localePath = useLocalePath()
   const switchLocalePath = useSwitchLocalePath()
 
-  const siteUrl = String(config.public.siteUrl || 'https://www.tallerbreddy.com').replace(/\/+$/, '')
+  const siteUrl = String(config.public.siteUrl || 'https://www.latelierbreddy.com').replace(/\/+$/, '')
   const ogImagePath = options.imagePath || '/images/og-breddy.jpg'
   const ogImageUrl = `${siteUrl}${ogImagePath.startsWith('/') ? ogImagePath : `/${ogImagePath}`}`
 

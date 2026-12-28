@@ -74,7 +74,7 @@ export default defineNuxtConfig({
 
   runtimeConfig: {
     public: {
-      siteUrl: 'https://www.tallerbreddy.com',
+      siteUrl: 'https://www.latelierbreddy.com',
       emailjsServiceId: process.env.NUXT_PUBLIC_EMAILJS_SERVICE_ID || 'service_9kzlb8r',
       emailjsTemplateId: process.env.NUXT_PUBLIC_EMAILJS_TEMPLATE_ID || 'template_nh2t77j',
       emailjsPublicKey: process.env.NUXT_PUBLIC_EMAILJS_PUBLIC_KEY || 'm8RSGUsDHxNz7JxAU'

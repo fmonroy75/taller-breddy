@@ -1,6 +1,6 @@
 export default defineEventHandler((event) => {
   const config = useRuntimeConfig()
-  const siteUrl = String(config.public.siteUrl || 'https://www.tallerbreddy.com').replace(/\/+$/, '')
+  const siteUrl = String(config.public.siteUrl || 'https://www.latelierbreddy.com').replace(/\/+$/, '')
   const today = new Date().toISOString().split('T')[0]
 
   const routes = [
