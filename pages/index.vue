@@ -68,7 +68,7 @@ const services = [
           <GalleryGrid
             :items="[
               { src: '/images/soudure-metal/galerie/IMG_3133.jpeg', alt: t('home.gallery.metalAlt'), title: t('home.gallery.metalTitle'), text: t('home.gallery.metalText'), category: 'soudure&metal' },
-              { src: '/images/bois-epoxy/galerie/mesa.PNG', alt: t('home.gallery.tableAlt'), title: t('home.gallery.tableTitle'), text: t('home.gallery.tableText'), category: 'wood&epoxy' },
+              { src: '/images/bois-epoxy/galerie/mesa.png', alt: t('home.gallery.tableAlt'), title: t('home.gallery.tableTitle'), text: t('home.gallery.tableText'), category: 'wood&epoxy' },
               { src: '/images/bois-epoxy/galerie/IMG_2186.jpeg', alt: t('home.gallery.chessAlt'), title: t('home.gallery.chessTitle'), text: t('home.gallery.chessText'), category: 'wood&epoxy' },
               { src: '/images/bois-epoxy/galerie/IMG_4034.jpeg', alt: t('home.gallery.epoxyAlt'), title: t('home.gallery.epoxyTitle'), text: t('home.gallery.epoxyText'), category: 'wood&epoxy' },
               { src: '/images/bois-epoxy/galerie/IMG1222.jpeg', alt: t('home.gallery.tableAlt'), title: t('home.gallery.tableTitle'), text: t('home.gallery.tableText'), category: 'wood&epoxy' },
@@ -88,9 +88,9 @@ const services = [
 
 
 
- //             { src: '/images/accueil/realisation-table.PNG', alt: t('home.gallery.tableAlt'), title: t('home.gallery.tableTitle'), text: t('home.gallery.tableText'), span: 'large' },
- //             { src: '/images/accueil/realisation-jeu.PNG', alt: t('home.gallery.chessAlt'), title: t('home.gallery.chessTitle'), text: t('home.gallery.chessText') },
- //             { src: '/images/bois-epoxy/galerie/ajedrez2.PNG', alt: t('home.gallery.detailAlt'), title: t('home.gallery.detailTitle'), text: t('home.gallery.detailText') }
+ //             { src: '/images/accueil/realisation-table.png', alt: t('home.gallery.tableAlt'), title: t('home.gallery.tableTitle'), text: t('home.gallery.tableText'), span: 'large' },
+ //             { src: '/images/accueil/realisation-jeu.png', alt: t('home.gallery.chessAlt'), title: t('home.gallery.chessTitle'), text: t('home.gallery.chessText') },
+ //             { src: '/images/bois-epoxy/galerie/ajedrez2.png', alt: t('home.gallery.detailAlt'), title: t('home.gallery.detailTitle'), text: t('home.gallery.detailText') }
             ]"
           />
         </div>

@@ -18,7 +18,7 @@ usePageSeo({
       :eyebrow="t('wood.hero.eyebrow')"
       :title="t('wood.hero.title')"
       :description="t('wood.hero.description')"
-      image="/images/bois-epoxy/hero/portada.PNG"
+      image="/images/bois-epoxy/hero/portada.png"
       :image-alt="t('wood.hero.imageAlt')"
     />
 
@@ -153,7 +153,7 @@ usePageSeo({
                 badge: 'Finition Main'
               },
               {
-                src: '/images/bois-epoxy/galerie/ajedrez2.PNG',
+                src: '/images/bois-epoxy/galerie/ajedrez2.png',
                 alt: t('wood.gallery.chessDetailAlt'),
                 title: t('wood.gallery.chessDetailTitle'),
                 category: 'Jeux & Échecs',
