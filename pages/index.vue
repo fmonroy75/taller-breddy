@@ -67,24 +67,24 @@ const services = [
         <div class="mt-10 sm:mt-14">
           <GalleryGrid
             :items="[
-              { src: '/images/soudure-metal/galerie/IMG_3133.JPEG', alt: t('home.gallery.metalAlt'), title: t('home.gallery.metalTitle'), text: t('home.gallery.metalText'), category: 'soudure&metal' },
+              { src: '/images/soudure-metal/galerie/IMG_3133.jpeg', alt: t('home.gallery.metalAlt'), title: t('home.gallery.metalTitle'), text: t('home.gallery.metalText'), category: 'soudure&metal' },
               { src: '/images/bois-epoxy/galerie/mesa.PNG', alt: t('home.gallery.tableAlt'), title: t('home.gallery.tableTitle'), text: t('home.gallery.tableText'), category: 'wood&epoxy' },
-              { src: '/images/bois-epoxy/galerie/IMG_2186.JPEG', alt: t('home.gallery.chessAlt'), title: t('home.gallery.chessTitle'), text: t('home.gallery.chessText'), category: 'wood&epoxy' },
-              { src: '/images/bois-epoxy/galerie/IMG_4034.JPEG', alt: t('home.gallery.epoxyAlt'), title: t('home.gallery.epoxyTitle'), text: t('home.gallery.epoxyText'), category: 'wood&epoxy' },
+              { src: '/images/bois-epoxy/galerie/IMG_2186.jpeg', alt: t('home.gallery.chessAlt'), title: t('home.gallery.chessTitle'), text: t('home.gallery.chessText'), category: 'wood&epoxy' },
+              { src: '/images/bois-epoxy/galerie/IMG_4034.jpeg', alt: t('home.gallery.epoxyAlt'), title: t('home.gallery.epoxyTitle'), text: t('home.gallery.epoxyText'), category: 'wood&epoxy' },
               { src: '/images/bois-epoxy/galerie/IMG1222.jpeg', alt: t('home.gallery.tableAlt'), title: t('home.gallery.tableTitle'), text: t('home.gallery.tableText'), category: 'wood&epoxy' },
-              { src: '/images/bois-epoxy/galerie/IMG_2547.JPEG', alt: t('home.gallery.epoxyAlt'), title: t('home.gallery.epoxyTitle'), text: t('home.gallery.epoxyText'), category: 'wood&epoxy' },              
-              { src: '/images/bois-epoxy/galerie/IMG_3290.JPEG', alt: t('home.gallery.epoxyAlt'), title: t('home.gallery.epoxyTitle'), text: t('home.gallery.epoxyText'), category: 'wood&epoxy' },                 
-              { src: '/images/bois-epoxy/galerie/IMG_3293.JPEG', alt: t('home.gallery.epoxyAlt'), title: t('home.gallery.epoxyTitle'), text: t('home.gallery.epoxyText'), category: 'wood&epoxy' },   
-              { src: '/images/bois-epoxy/galerie/IMG_3610.JPEG', alt: t('home.gallery.epoxyAlt'), title: t('home.gallery.epoxyTitle'), text: t('home.gallery.epoxyText'), category: 'wood&epoxy' },
-              { src: '/images/bois-epoxy/galerie/IMG_3622.JPEG', alt: t('home.gallery.epoxyAlt'), title: t('home.gallery.epoxyTitle'), text: t('home.gallery.epoxyText'), category: 'wood&epoxy' },
-              { src: '/images/bois-epoxy/galerie/IMG_3625.JPEG', alt: t('home.gallery.epoxyAlt'), title: t('home.gallery.epoxyTitle'), text: t('home.gallery.epoxyText'), category: 'wood&epoxy' },
-              { src: '/images/bois-epoxy/galerie/IMG_3701.JPEG', alt: t('home.gallery.epoxyAlt'), title: t('home.gallery.epoxyTitle'), text: t('home.gallery.epoxyText'), category: 'wood&epoxy' },
+              { src: '/images/bois-epoxy/galerie/IMG_2547.jpeg', alt: t('home.gallery.epoxyAlt'), title: t('home.gallery.epoxyTitle'), text: t('home.gallery.epoxyText'), category: 'wood&epoxy' },              
+              { src: '/images/bois-epoxy/galerie/IMG_3290.jpeg', alt: t('home.gallery.epoxyAlt'), title: t('home.gallery.epoxyTitle'), text: t('home.gallery.epoxyText'), category: 'wood&epoxy' },                 
+              { src: '/images/bois-epoxy/galerie/IMG_3293.jpeg', alt: t('home.gallery.epoxyAlt'), title: t('home.gallery.epoxyTitle'), text: t('home.gallery.epoxyText'), category: 'wood&epoxy' },   
+              { src: '/images/bois-epoxy/galerie/IMG_3610.jpeg', alt: t('home.gallery.epoxyAlt'), title: t('home.gallery.epoxyTitle'), text: t('home.gallery.epoxyText'), category: 'wood&epoxy' },
+              { src: '/images/bois-epoxy/galerie/IMG_3622.jpeg', alt: t('home.gallery.epoxyAlt'), title: t('home.gallery.epoxyTitle'), text: t('home.gallery.epoxyText'), category: 'wood&epoxy' },
+              { src: '/images/bois-epoxy/galerie/IMG_3625.jpeg', alt: t('home.gallery.epoxyAlt'), title: t('home.gallery.epoxyTitle'), text: t('home.gallery.epoxyText'), category: 'wood&epoxy' },
+              { src: '/images/bois-epoxy/galerie/IMG_3701.jpeg', alt: t('home.gallery.epoxyAlt'), title: t('home.gallery.epoxyTitle'), text: t('home.gallery.epoxyText'), category: 'wood&epoxy' },
               { src: '/images/bois-epoxy/galerie/IMG_5025.png', alt: t('home.gallery.epoxyAlt'), title: t('home.gallery.epoxyTitle'), text: t('home.gallery.epoxyText'),span: 'large' },
-              { src: '/images/conception-3d/galerie/IMG_3681.JPEG', alt: t('home.gallery.3dAlt'), title: t('home.gallery.3dTitle'), text: t('home.gallery.3dText'), category: 'conception 3d' },
-              { src: '/images/conception-3d/galerie/IMG_3668.JPEG', alt: t('home.gallery.3dAlt'), title: t('home.gallery.3dTitle'), text: t('home.gallery.3dText'), category: 'conception 3d' },
+              { src: '/images/conception-3d/galerie/IMG_3681.jpeg', alt: t('home.gallery.3dAlt'), title: t('home.gallery.3dTitle'), text: t('home.gallery.3dText'), category: 'conception 3d' },
+              { src: '/images/conception-3d/galerie/IMG_3668.jpeg', alt: t('home.gallery.3dAlt'), title: t('home.gallery.3dTitle'), text: t('home.gallery.3dText'), category: 'conception 3d' },
 
               { src: '/images/bois-epoxy/galerie/IMG_0770.png', alt: t('home.gallery.epoxyAlt'), title: t('home.gallery.epoxyTitle'), text: t('home.gallery.epoxyText'), category: 'wood&epoxy' },
-              { src: '/images/bois-epoxy/galerie/IMG_3642.JPEG', alt: t('home.gallery.epoxyAlt'), title: t('home.gallery.epoxyTitle'), text: t('home.gallery.epoxyText'), category: 'wood&epoxy' }
+              { src: '/images/bois-epoxy/galerie/IMG_3642.jpeg', alt: t('home.gallery.epoxyAlt'), title: t('home.gallery.epoxyTitle'), text: t('home.gallery.epoxyText'), category: 'wood&epoxy' }
 
 
 

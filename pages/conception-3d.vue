@@ -142,7 +142,7 @@ usePageSeo({
                 text: t('threed.gallery.realisationTag')
               },*/
               {
-                src: '/images/conception-3d/galerie/IMG_3668.JPEG',
+                src: '/images/conception-3d/galerie/IMG_3668.jpeg',
                 alt: t('threed.gallery.customAlt'),
                 title: t('threed.gallery.customTitle'),
                 category: 'realisations',
@@ -150,7 +150,7 @@ usePageSeo({
                 text: t('threed.gallery.realisationTag')
               },
               {
-                src: '/images/conception-3d/galerie/IMG_3681.JPEG',
+                src: '/images/conception-3d/galerie/IMG_3681.jpeg',
                 alt: t('threed.gallery.customAlt'),
                 title: t('threed.gallery.customTitle'),
                 category: 'realisations',

@@ -18,7 +18,7 @@ usePageSeo({
       :eyebrow="t('metal.hero.eyebrow')"
       :title="t('metal.hero.title')"
       :description="t('metal.hero.description')"
-      image="/images/soudure-metal/hero/IMG_3138.JPEG"
+      image="/images/soudure-metal/hero/IMG_3138.jpeg"
       :image-alt="t('metal.hero.imageAlt')"
     />
 
@@ -39,7 +39,7 @@ usePageSeo({
       <div class="breddy-container">
         <SectionIntro :eyebrow="t('metal.gallery.eyebrow')" :title="t('metal.gallery.title')" :text="t('metal.gallery.text')" dark />
         <div class="mt-14 grid gap-5 md:grid-cols-3">
-          <img v-for="src in ['/images/soudure-metal/galerie/IMG_0880.JPEG','/images/soudure-metal/galerie/IMG_1116.JPEG','/images/soudure-metal/galerie/IMG_3137.JPEG','/images/soudure-metal/galerie/IMG_3133.JPEG','/images/soudure-metal/galerie/IMG_3138.JPEG']" :key="src" :src="useAssetPath(src)" :alt="t('metal.gallery.placeholderAlt')" class="aspect-[4/3] w-full object-cover" loading="lazy">
+          <img v-for="src in ['/images/soudure-metal/galerie/IMG_0880.jpeg','/images/soudure-metal/galerie/IMG_1116.jpeg','/images/soudure-metal/galerie/IMG_3137.jpeg','/images/soudure-metal/galerie/IMG_3133.jpeg','/images/soudure-metal/galerie/IMG_3138.jpeg']" :key="src" :src="useAssetPath(src)" :alt="t('metal.gallery.placeholderAlt')" class="aspect-[4/3] w-full object-cover" loading="lazy">
         </div>
       </div>
     </section>

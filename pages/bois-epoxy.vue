@@ -67,7 +67,7 @@ usePageSeo({
           <figure class="group relative overflow-hidden rounded-xl border border-breddy-stone/50 bg-breddy-charcoal shadow-md">
             <div class="aspect-[16/9] overflow-hidden">
               <img
-                :src="useAssetPath('/images/bois-epoxy/galerie/IMG_4029.JPEG')"
+                :src="useAssetPath('/images/bois-epoxy/galerie/IMG_4029.jpeg')"
                 :alt="t('wood.cnc.img2Alt')"
                 class="h-full w-full scale-[1.3] object-cover object-[52%_54%] transition duration-700 group-hover:scale-[1.36]"
                 loading="lazy"
@@ -107,7 +107,7 @@ usePageSeo({
                 span: 'large'
               },
               {
-                src: '/images/bois-epoxy/galerie/IMG_0866.JPEG',
+                src: '/images/bois-epoxy/galerie/IMG_0866.jpeg',
                 alt: t('wood.gallery.tableAlt'),
                 title: 'Table de cuisine',
                 category: 'Tables & Mobilier',
@@ -125,7 +125,7 @@ usePageSeo({
                 badge: 'Atelier Granby'
               },
               {
-                src: '/images/soudure-metal/galerie/IMG_3131.JPEG',
+                src: '/images/soudure-metal/galerie/IMG_3131.jpeg',
                 alt: t('wood.gallery.tableAlt'),
                 title: 'Étagères en époxy avec supports en métal et éclairage DEL',
                 category: 'Tables & Mobilier',
@@ -134,7 +134,7 @@ usePageSeo({
                 badge: 'Atelier Granby'
               },
               {
-                src: '/images/bois-epoxy/galerie/IMG_3619.JPEG',
+                src: '/images/bois-epoxy/galerie/IMG_3619.jpeg',
                 alt: t('wood.gallery.chessDetailAlt'),
                 title: t('wood.gallery.chessDetailTitle'),
                 category: 'Jeux & Échecs',
@@ -144,7 +144,7 @@ usePageSeo({
                 span: 'large'
               },
               {
-                src: '/images/bois-epoxy/galerie/IMG_2186.JPEG',
+                src: '/images/bois-epoxy/galerie/IMG_2186.jpeg',
                 alt: t('wood.gallery.chessAlt'),
                 title: t('wood.gallery.chessTitle'),
                 category: 'Jeux & Échecs',
@@ -176,7 +176,7 @@ usePageSeo({
               
 
               {
-                src: '/images/bois-epoxy/galerie/IMG_3294.JPEG',
+                src: '/images/bois-epoxy/galerie/IMG_3294.jpeg',
                 alt: t('wood.gallery.accessoriesAlt'),
                 title: 'Planche murale Océan',
                 category: 'Décoration & Accessoires',
@@ -195,7 +195,7 @@ usePageSeo({
                 span: 'large'
               },
               {
-                src: '/images/bois-epoxy/galerie/IMG_3637.JPEG',
+                src: '/images/bois-epoxy/galerie/IMG_3637.jpeg',
                 alt: t('wood.gallery.jewelryAlt'),
                 title: t('wood.gallery.jewelryTitle'),
                 category: 'Décoration & Accessoires',
@@ -205,7 +205,7 @@ usePageSeo({
                 span: 'large'
               },*/
               {
-                src: '/images/bois-epoxy/galerie/IMG_3643.JPEG',
+                src: '/images/bois-epoxy/galerie/IMG_3643.jpeg',
                 alt: t('wood.gallery.clesAlt'),
                 title: t('wood.gallery.clesTitle'),
                 category: 'Décoration & Accessoires',
@@ -214,7 +214,7 @@ usePageSeo({
                 badge: 'Création Unique'
               },
               {
-                src: '/images/bois-epoxy/galerie/IMG_3642.JPEG',
+                src: '/images/bois-epoxy/galerie/IMG_3642.jpeg',
                 alt: t('wood.gallery.jewelryAlt'),
                 title: t('wood.gallery.jewelryTitle'),
                 category: 'Décoration & Accessoires',
@@ -223,7 +223,7 @@ usePageSeo({
                 badge: 'Granby'
               },
               {
-                src: '/images/bois-epoxy/galerie/IMG_3298.JPEG',
+                src: '/images/bois-epoxy/galerie/IMG_3298.jpeg',
                 alt: t('wood.gallery.jewelryAlt'),
                 title:  t('wood.gallery.jewelryTitle'),
                 category: 'Décoration & Accessoires',
@@ -232,7 +232,7 @@ usePageSeo({
                 badge: 'Granby'
               },
 {
-                src: '/images/bois-epoxy/galerie/IMG_3705.JPEG',
+                src: '/images/bois-epoxy/galerie/IMG_3705.jpeg',
                 alt: t('wood.gallery.cuttingBoardAlt'),
                 title: t('wood.gallery.cuttingBoardText'),
                 /*title: t('wood.gallery.ouvres-bouteillesTitle'),*/
@@ -242,7 +242,7 @@ usePageSeo({
                 badge: 'Artisanat'
               },
               {
-                src: '/images/bois-epoxy/galerie/IMG_3290.JPEG',
+                src: '/images/bois-epoxy/galerie/IMG_3290.jpeg',
                 alt: t('wood.gallery.charcuterieBoardAlt'),
                 title: 'Planche tournante à charcuterie Océan',
                 category: 'Planches & Art de la table',
@@ -251,7 +251,7 @@ usePageSeo({
                 badge: 'Usage Quotidien'
               },
               {
-                src: '/images/bois-epoxy/galerie/IMG_3610.JPEG',
+                src: '/images/bois-epoxy/galerie/IMG_3610.jpeg',
                 alt: t('wood.gallery.cuttingBoardAlt'),
                 title: t('wood.gallery.cuttingBoardText'),
                 category: 'Planches & Art de la table',
@@ -261,7 +261,7 @@ usePageSeo({
               },
               
               {
-                src: '/images/bois-epoxy/galerie/IMG_3625.JPEG',
+                src: '/images/bois-epoxy/galerie/IMG_3625.jpeg',
                 alt: t('wood.gallery.cuttingBoardAlt'),
                 title: t('wood.gallery.cuttingBoardText'),
                 category: 'Planches & Art de la table',
@@ -271,7 +271,7 @@ usePageSeo({
               },
               
               {
-                src: '/images/bois-epoxy/galerie/IMG_3293.JPEG',
+                src: '/images/bois-epoxy/galerie/IMG_3293.jpeg',
                 alt: t('wood.gallery.accessoriesAlt'),
                 title: 'Sous verre coquillage en époxy',
                 category: 'Planches & Art de la table',
@@ -290,7 +290,7 @@ usePageSeo({
                 badge: 'Sur Mesure'
               },
               {
-                src: '/images/bois-epoxy/galerie/IMG_3288.JPEG',
+                src: '/images/bois-epoxy/galerie/IMG_3288.jpeg',
                 alt: t('wood.gallery.charcuterieBoardAlt'),
                 title: t('wood.gallery.charcuterieBoardText'),
                 category: 'Planches & Art de la table',
@@ -300,7 +300,7 @@ usePageSeo({
               },
               
               {
-                src: '/images/bois-epoxy/galerie/IMG_3701.JPEG',
+                src: '/images/bois-epoxy/galerie/IMG_3701.jpeg',
                 alt: t('wood.gallery.cuttingBoardAlt'),
                 title: t('wood.gallery.cuttingBoardText'),
                 category: 'Planches & Art de la table',
@@ -310,7 +310,7 @@ usePageSeo({
               },
               
               {
-                src: '/images/bois-epoxy/galerie/IMG_2547.JPEG',
+                src: '/images/bois-epoxy/galerie/IMG_2547.jpeg',
                 alt: t('wood.gallery.cutting2BoardAlt'),
                 title: t('wood.gallery.cutting2BoardText'),
                 category: 'Planches & Art de la table',
@@ -320,7 +320,7 @@ usePageSeo({
               },
               
               {
-                src: '/images/bois-epoxy/galerie/IMG_3270.JPEG',
+                src: '/images/bois-epoxy/galerie/IMG_3270.jpeg',
                 alt: t('wood.gallery.ouvres-bouteillesTitle'),
                 
                 title: t('wood.gallery.ouvres-bouteillesTitle'),
