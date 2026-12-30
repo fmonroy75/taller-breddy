@@ -48,7 +48,7 @@ usePageSeo({
             :items="[
               /* Conception */
                             {
-                src: '/images/conception-3d/galerie/Octane Image complète.jpg',
+                src: '/images/conception-3d/galerie/Octane_Image_complete.jpg',
                 alt: t('threed.gallery.gearAlt'),
                 title: t('threed.gallery.gearTitle'),
                 category: 'conception',
@@ -64,7 +64,7 @@ usePageSeo({
                 text: t('threed.gallery.conceptionTag')
               },
               {
-                src: '/images/conception-3d/galerie/Couvert camping image complète.jpg',
+                src: '/images/conception-3d/galerie/Couvert_camping_image_complete.jpg',
                 alt: t('threed.gallery.passeAlt'),
                 title: t('threed.gallery.passeTitle'),
                 category: 'conception',
@@ -116,7 +116,7 @@ usePageSeo({
                 text: t('threed.gallery.realisationTag')
               },*/
               {
-                src: '/images/conception-3d/galerie/Scie à ruban esquisse.jpg',
+                src: '/images/conception-3d/galerie/Scie_a_ruban_esquisse.jpg',
                 alt: t('threed.gallery.scieAlt'),
                 title: t('threed.gallery.scieTitle'),
                 category: 'conception',
