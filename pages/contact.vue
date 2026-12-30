@@ -5,7 +5,7 @@ usePageSeo({
   titleKey: 'seo.contact.title',
   descriptionKey: 'seo.contact.description',
   path: '/contact',
-  imageAltKey: 'contact.hero.imageAlt',
+  imageAltKey: 'seo.contact.ogAlt',
   pageType: 'ContactPage'
 })
 </script>

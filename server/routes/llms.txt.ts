@@ -59,6 +59,6 @@ export default defineEventHandler((event) => {
 ## Machine-Readable Resources
 - [Sitemap](${siteUrl}/sitemap.xml)
 - [Robots](${siteUrl}/robots.txt)
-- [Open Graph Card](${siteUrl}/images/og-breddy.jpg)
+- [Open Graph Card](${siteUrl}/images/og-atelier-breddy.jpg)
 `
 })

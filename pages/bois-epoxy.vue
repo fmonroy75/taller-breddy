@@ -6,7 +6,7 @@ usePageSeo({
   titleKey: 'seo.wood.title',
   descriptionKey: 'seo.wood.description',
   path: '/bois-epoxy',
-  imageAltKey: 'wood.hero.imageAlt',
+  imageAltKey: 'seo.wood.ogAlt',
   pageType: 'Service',
   serviceName: 'Bois & Époxy, Gravure CNC & Restauration'
 })

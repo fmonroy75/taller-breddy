@@ -6,7 +6,7 @@ usePageSeo({
   titleKey: 'seo.metal.title',
   descriptionKey: 'seo.metal.description',
   path: '/soudure-metal',
-  imageAltKey: 'metal.hero.imageAlt',
+  imageAltKey: 'seo.metal.ogAlt',
   pageType: 'Service',
   serviceName: 'Soudure & Métal'
 })

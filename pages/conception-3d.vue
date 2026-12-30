@@ -6,7 +6,7 @@ usePageSeo({
   titleKey: 'seo.threed.title',
   descriptionKey: 'seo.threed.description',
   path: '/conception-3d',
-  imageAltKey: 'threed.hero.imageAlt',
+  imageAltKey: 'seo.threed.ogAlt',
   pageType: 'Service',
   serviceName: 'Conception & Impression 3D',
   faqItems: [

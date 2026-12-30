@@ -6,7 +6,7 @@ usePageSeo({
   titleKey: 'seo.home.title',
   descriptionKey: 'seo.home.description',
   path: '/',
-  imageAltKey: 'home.hero.imageAlt'
+  imageAltKey: 'seo.home.ogAlt'
 })
 
 const services = [

@@ -16,7 +16,7 @@ export const usePageSeo = (options: PageSeoOptions) => {
   const switchLocalePath = useSwitchLocalePath()
 
   const siteUrl = String(config.public.siteUrl || 'https://www.latelierbreddy.com').replace(/\/+$/, '')
-  const ogImagePath = options.imagePath || '/images/og-breddy.jpg'
+  const ogImagePath = options.imagePath || '/images/og-atelier-breddy.jpg'
   const ogImageUrl = `${siteUrl}${ogImagePath.startsWith('/') ? ogImagePath : `/${ogImagePath}`}`
 
   const canonicalUrl = computed(() => {
@@ -82,7 +82,7 @@ export const usePageSeo = (options: PageSeoOptions) => {
           '@type': 'ImageObject',
           url: `${siteUrl}/images/brand/logo-breddy.png`
         },
-        image: `${siteUrl}/images/og-breddy.jpg`,
+        image: `${siteUrl}/images/og-atelier-breddy.jpg`,
         description: t('seo.home.description'),
         foundingDate: '2024-04',
         founder: [

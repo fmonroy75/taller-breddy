@@ -9,7 +9,7 @@ usePageSeo({
   titleKey: 'seo.privacy.title',
   descriptionKey: 'seo.privacy.description',
   path: '/politique-de-confidentialite',
-  imageAltKey: 'contact.hero.imageAlt'
+  imageAltKey: 'seo.home.ogAlt'
 })
 </script>
 
