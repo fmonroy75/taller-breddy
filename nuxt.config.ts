@@ -52,7 +52,8 @@ export default defineNuxtConfig({
   },
 
   app: {
-    baseURL: process.env.NUXT_APP_BASE_URL || '/taller-breddy/',
+    // para git baseURL: process.env.NUXT_APP_BASE_URL || '/taller-breddy/',
+    baseURL: '/',
     head: {
       htmlAttrs: { lang: 'fr' },
       meta: [
