@@ -328,6 +328,15 @@ usePageSeo({
                 categoryLabel: 'Ouvres-bouteilles',
                 text: t('wood.gallery.ouvres-bouteillesText'),
                 badge: 'Artisanat'
+              },
+                {
+                src: '/images/bois-epoxy/galerie/IMG_4029.jpeg',
+                alt: t('wood.gallery.cuttingCNCBoardAlt'),
+                title: t('wood.gallery.cuttingCNCBoardText'),
+                category: 'Planches & Art de la table',
+                categoryLabel: 'Art de la Table',
+                text: 'Bois Massif, Époxy & Huile Naturelle',
+                badge: 'CNC'
               }
             ]"
           />
